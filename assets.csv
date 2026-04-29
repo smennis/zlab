@@ -1,0 +1,1001 @@
+hostname,last_seen_date,last_logged_in_user,mac_address,operating_system,owner_name,owner_email,company_org
+LT-9361,2025-08-20,barbara.young,77:70:0a:f4:00:a9,macOS 14.5 Sonoma,Quinn Thompson,quinn.thompson@acmecorp.com,Product Management
+LNX-2381,2025-11-15,,48:38:ba:25:bf:ca,Ubuntu 22.04 LTS,Amanda Ramirez,amanda.ramirez@acmecorp.com,Finance
+MAC-7798,2025-08-23,barbara_rivera,b6:72:59:c1:9d:96,Windows 11 Pro 23H2,Robert Berg,robert.berg@acmecorp.com,Security
+VM-3828,2026-04-13,christopher_costa,35:fe:48:a9:27:79,Ubuntu 22.04 LTS,Ashley Taylor,ashley.taylor@acmecorp.com,Marketing
+MAC-6992,2025-04-21,msmith,22:b3:83:37:00:18,Red Hat Enterprise Linux 8.9,Nancy Jackson,nancy.jackson@acmecorp.com,Facilities
+VM-9586,2025-10-19,donald_chen,73:53:e7:25:11:96,,Riley Hill,riley.hill@acmecorp.io,IT Operations
+MAC-7561,2025-04-20,qgarcia,f7:0f:dc:54:de:50,Ubuntu 22.04 LTS,Taylor Nelson,taylor.nelson@acmecorp.com,Customer Support
+SRV-3248,2025-07-27,charles.martin,c9:fb:4e:1b:b8:01,Ubuntu 24.04 LTS,Taylor Adams,taylor.adams@acmecorp.com,Design
+MAC-7171,,cgarcia,9d:cb:f1:fa:87:2e,Red Hat Enterprise Linux 9.3,Paul Davis,paul.davis@acmecorp.io,Marketing
+WS-5658,,tanderson,4d:31:2b:b0:d3:74,Red Hat Enterprise Linux 9.3,Kevin Young,kevin.young@acmecorp.com,Design
+SRV-1844,2025-07-10,donald.martin,11:4b:3d:e5:58:55,macOS 14.5 Sonoma,Melissa Martinez,melissa.martinez@acmecorp.com,Legal
+WS-7232,2025-06-12,jtaylor,22:2c:c6:cb:a6:8d,Windows 11 Pro 23H2,Robert Berg,robert.berg@acmecorp.com,Security
+VM-6759,2026-02-12,emily.nguyen,33:92:b0:d2:87:c4,Debian 12,,kimberly.anderson@acmecorp.com,Engineering
+LNX-5480,2025-10-06,,a9:79:19:f3:89:be,,Patricia Brown,patricia.brown@acmecorp.io,Research
+MAC-3330,2025-05-14,riley.anderson,e2:a4:89:d5:2d:60,Red Hat Enterprise Linux 8.9,Carol Adams,carol.adams@acmecorp.com,Sales
+LNX-2421,2026-02-07,aallen,0e:58:62:66:1d:7f,,,kimberly.martinez@acmecorp.io,Human Resources
+LT-7824,2025-08-14,skyler_davis,,Fedora 40,Kimberly Hernandez,kimberly.hernandez@acmecorp.io,Research
+DT-6531,2025-12-18,bgarcia,,,Patricia Thomas,patricia.thomas@acmecorp.com,Marketing
+CB-6968,2025-05-18,michelle_clark,,Windows 11 Pro 23H2,Margaret Berg,margaret.berg@acmecorp.io,DevOps
+CB-3503,,taylor_martin,8c:d8:c0:b2:eb:81,Ubuntu 24.04 LTS,Amanda Ramirez,amanda.ramirez@acmecorp.com,Finance
+SRV-6813,,msingh,90:98:37:f6:20:ac,Ubuntu 22.04 LTS,Kimberly Jackson,kimberly.jackson@acmecorp.io,Compliance
+MAC-3858,2026-01-23,timothy.thomas,ce:a3:47:0d:fe:97,Red Hat Enterprise Linux 8.9,William Chen,william.chen@acmecorp.com,QA
+WS-1508,2025-11-05,joseph_baker,f3:b7:99:57:5c:96,Windows 10 Enterprise 21H2,Skyler Chen,skyler.chen@acmecorp.io,Data Science
+MAC-8032,2025-05-16,michelle.garcia,9d:d7:a9:be:85:96,Windows 10 Pro 22H2,Richard Kim,richard.kim@acmecorp.io,DevOps
+MAC-5949,2026-01-20,rbaker,d3:1b:4d:46:66:af,Fedora 40,Steven Garcia,steven.garcia@acmecorp.com,Marketing
+SRV-3068,2025-06-10,christopher.green,,macOS 15.2 Sequoia,Matthew Miller,matthew.miller@acmecorp.io,DevOps
+WS-7797,2025-06-19,msanchez,c4:02:13:66:bf:07,ChromeOS 120,Kenneth Ramirez,kenneth.ramirez@acmecorp.io,Sales
+VM-5161,2025-11-04,michael_harris,55:21:17:98:94:e9,ChromeOS 120,Alex Baker,alex.baker@acmecorp.io,Business Development
+VM-9824,2025-08-22,rhernandez,,Windows 10 Enterprise 21H2,Skyler White,,Product Management
+SRV-8483,2025-05-31,matthew_muller,18:18:37:0a:18:3b,Red Hat Enterprise Linux 9.3,Jennifer Yamamoto,jennifer.yamamoto@acmecorp.com,Finance
+CB-6554,2025-06-11,,33:8a:46:d6:35:3c,Windows 10 Pro 22H2,Elizabeth Taylor,elizabeth.taylor@acmecorp.com,Product Management
+DT-8135,2026-01-16,anthony.jackson,,macOS 14.5 Sonoma,John Martin,john.martin@acmecorp.io,Sales
+VM-8941,2026-03-04,kevin.young,26:33:83:76:e9:97,Windows 11 Pro 22H2,Jessica Anderson,jessica.anderson@acmecorp.com,
+VM-8635,2025-05-18,melissa.davis,17:04:46:57:a8:b7,macOS 13.6 Ventura,James Campbell,james.campbell@acmecorp.io,Research
+WS-7371,2025-10-07,ssingh,f4:d7:55:39:43:1e,macOS 15.2 Sequoia,Betty Moore,betty.moore@acmecorp.com,IT Operations
+LT-5920,2026-01-27,deborah_thompson,,Windows 10 Enterprise 21H2,Matthew Smith,matthew.smith@acmecorp.io,Customer Support
+CB-3956,,christopher_smith,72:ad:30:dd:7f:f6,Red Hat Enterprise Linux 9.3,Robert Allen,robert.allen@acmecorp.com,Customer Support
+MAC-9071,2025-06-04,syamamoto,54:26:fb:a4:7b:a9,Windows 11 Pro 22H2,Harper Yamamoto,harper.yamamoto@acmecorp.com,Sales
+DT-5952,2025-09-06,andrew.lewis,e4:a1:3c:fe:09:34,Windows 11 Pro 22H2,John Singh,,Compliance
+LT-2041,2025-06-07,steven.scott,e9:ae:ba:1b:72:e8,Debian 12,Patricia Brown,patricia.brown@acmecorp.io,Research
+DT-8454,2026-01-06,,95:bf:36:17:54:fc,Red Hat Enterprise Linux 8.9,Paul Davis,paul.davis@acmecorp.io,Marketing
+DT-6962,2026-01-09,alex_gonzalez,d4:17:3f:e6:ea:44,Windows 11 Pro 23H2,Riley Jones,,DevOps
+CB-4697,2025-08-12,harper_lopez,41:35:c6:a4:c4:d6,macOS 14.3 Sonoma,Quinn Thompson,quinn.thompson@acmecorp.com,Product Management
+WS-2121,2026-02-18,brian_muller,a0:6f:66:6b:94:b0,Windows 10 Enterprise 21H2,Kevin Young,kevin.young@acmecorp.com,Design
+DT-2234,2025-06-07,lcarter,d5:92:d8:06:36:0c,Windows 11 Pro 22H2,Jessica Gonzalez,jessica.gonzalez@acmecorp.com,Design
+VM-5215,2025-05-15,morgan_brown,68:10:b7:e7:34:72,ChromeOS 118,Sandra Harris,sandra.harris@acmecorp.io,Design
+WS-3589,2025-05-24,,d5:a0:1b:06:80:67,Fedora 40,Skyler Thompson,skyler.thompson@acmecorp.com,Product Management
+SRV-2940,2025-07-02,joshua_gonzalez,96:e5:5a:26:5f:58,Windows 10 Pro 22H2,Joshua Williams,joshua.williams@acmecorp.com,Executive
+LNX-3868,2025-12-20,,4f:14:4e:a5:1a:9a,ChromeOS 118,Matthew Moore,matthew.moore@acmecorp.io,DevOps
+WS-5011,2025-08-06,shernandez,ce:2f:b2:71:6d:a9,Ubuntu 24.04 LTS,Margaret Berg,margaret.berg@acmecorp.io,DevOps
+DT-7363,2025-06-01,,e4:7b:7c:14:a4:c3,Windows 10 Pro 22H2,Riley Sanchez,riley.sanchez@acmecorp.com,Legal
+SRV-2402,2025-03-31,tallen,97:62:a4:2a:31:55,ChromeOS 118,Richard Kim,richard.kim@acmecorp.io,DevOps
+LNX-1470,2025-09-24,susan_wright,de:24:4e:0c:eb:a9,,Melissa Scott,melissa.scott@acmecorp.io,Compliance
+VM-3977,2025-12-18,mgreen,08:c7:3c:03:20:17,Windows 11 Enterprise 23H2,Kimberly Martinez,kimberly.martinez@acmecorp.io,Human Resources
+MAC-9108,2025-04-03,matthew_sanchez,,macOS 14.3 Sonoma,Patricia Brown,patricia.brown@acmecorp.io,Research
+WS-3496,2025-05-18,alex_tanaka,05:48:3f:15:02:c9,Windows 11 Enterprise 23H2,Linda Muller,linda.muller@acmecorp.com,Compliance
+MAC-2647,2025-08-10,barbara_anderson,63:3a:5c:1b:ec:25,Windows 11 Enterprise 23H2,Robert Perez,robert.perez@acmecorp.com,Compliance
+CB-8460,2025-05-29,charles.flores,a2:f8:e6:a8:9c:4e,Ubuntu 20.04 LTS,George Young,george.young@acmecorp.com,Design
+LNX-5833,2025-04-16,ssingh,a9:f5:ec:e4:b7:9c,Windows 10 Pro 22H2,James Perez,james.perez@acmecorp.com,Customer Support
+DT-9548,2026-01-19,avery.green,09:0f:cf:6c:12:85,ChromeOS 118,William White,william.white@acmecorp.io,IT Operations
+DT-6096,2025-12-02,steven.allen,05:7a:54:47:e4:51,Windows 10 Enterprise 21H2,Ashley Taylor,ashley.taylor@acmecorp.com,Marketing
+VM-1822,2025-12-15,john.nelson,b8:c6:f0:e8:17:14,Ubuntu 22.04 LTS,Carol Adams,carol.adams@acmecorp.com,Sales
+LNX-8753,2025-07-25,madams,27:80:c0:72:cf:b4,Ubuntu 20.04 LTS,Thomas Davis,thomas.davis@acmecorp.com,Design
+LT-5458,2026-01-02,michelle.moore,50:b9:3c:75:d4:a9,Debian 12,William White,william.white@acmecorp.io,IT Operations
+CB-1430,,,52:44:14:4b:1c:55,macOS 15.2 Sequoia,Robert Perez,robert.perez@acmecorp.com,Compliance
+WS-5700,2025-05-26,jwilson,f1:f6:57:70:d2:49,macOS 15.2 Sequoia,Mary Lopez,mary.lopez@acmecorp.io,Executive
+LT-3067,2025-07-01,matthew.harris,67:d6:4c:31:5a:f3,Windows 11 Pro 22H2,Mary Nelson,mary.nelson@acmecorp.com,QA
+VM-7580,2025-06-25,james_berg,d7:bd:16:db:75:f6,Red Hat Enterprise Linux 9.3,Susan Nelson,susan.nelson@acmecorp.io,Product Management
+LNX-6933,2026-02-20,deborah.anderson,d1:83:60:02:03:3c,Red Hat Enterprise Linux 9.3,Skyler Chen,skyler.chen@acmecorp.io,Data Science
+SRV-6169,2025-07-04,cwright,8d:cb:68:d3:f7:5b,ChromeOS 118,Kenneth Hernandez,kenneth.hernandez@acmecorp.com,Legal
+LNX-8126,2025-05-27,joseph_lewis,33:6d:cd:ad:1a:52,Windows 11 Pro 23H2,Betty Nelson,betty.nelson@acmecorp.io,Facilities
+CB-3194,2026-01-06,joshua_williams,cd:92:1d:59:fd:e0,,Joshua Taylor,joshua.taylor@acmecorp.com,Facilities
+VM-3198,2025-08-08,donna_hernandez,,Windows 11 Pro 23H2,James Perez,james.perez@acmecorp.com,Customer Support
+DT-3114,2025-07-03,james_mitchell,2e:91:b2:b1:8d:73,macOS 14.5 Sonoma,Thomas Sanchez,thomas.sanchez@acmecorp.com,
+CB-9664,2026-03-23,lisa_davis,80:e2:c1:f7:7c:ad,Fedora 40,Jessica Gonzalez,jessica.gonzalez@acmecorp.com,Design
+DT-6770,2025-06-09,joseph_baker,a1:d3:b4:04:86:7f,Red Hat Enterprise Linux 9.3,Sandra King,sandra.king@acmecorp.io,Design
+SRV-4590,2026-01-08,sarah_lopez,61:ff:66:78:7b:87,macOS 14.5 Sonoma,Michael Miller,michael.miller@acmecorp.io,DevOps
+DT-5494,2025-05-18,ashley.flores,15:f6:be:a1:fc:8c,ChromeOS 120,Jennifer Yamamoto,jennifer.yamamoto@acmecorp.com,Finance
+LNX-2106,2025-07-27,,59:ea:3d:eb:a1:04,,Amanda Ramirez,amanda.ramirez@acmecorp.com,Finance
+LNX-2965,2025-12-16,dflores,ff:d9:6b:d6:be:ba,macOS 13.6 Ventura,Sandra King,sandra.king@acmecorp.io,Design
+LNX-3131,2025-12-12,kramirez,4c:f2:04:5a:d7:ff,ChromeOS 120,John Singh,john.singh@acmecorp.io,Compliance
+LNX-5634,2025-10-08,william.brown,f3:31:e6:ab:85:b8,ChromeOS 118,Avery Tanaka,avery.tanaka@acmecorp.io,
+LNX-5843,2025-06-23,andrew_adams,91:b5:a6:f9:e4:28,Ubuntu 24.04 LTS,Taylor Patel,taylor.patel@acmecorp.com,Executive
+VM-9938,2025-06-10,betty.yamamoto,af:74:a0:a2:95:88,Red Hat Enterprise Linux 9.3,Mary Nelson,mary.nelson@acmecorp.com,QA
+LT-9866,2025-09-11,barbara.yamamoto,78:80:28:6b:55:cb,Windows 11 Enterprise 23H2,Richard Jackson,richard.jackson@acmecorp.com,Sales
+DT-5349,2026-03-18,donna.martinez,c7:9e:75:7e:91:e2,Windows 10 Enterprise 21H2,Mark Patel,mark.patel@acmecorp.com,
+VM-2259,2025-08-29,rwright,45:5a:e9:de:9e:b1,macOS 14.3 Sonoma,Karen Kim,karen.kim@acmecorp.com,Product Management
+CB-6881,,timothy.yamamoto,f0:04:fb:f4:99:04,Ubuntu 24.04 LTS,Timothy Lopez,timothy.lopez@acmecorp.com,Data Science
+VM-1606,2025-10-09,amanda_mitchell,c1:70:86:28:d8:7a,macOS 13.6 Ventura,Mary Lopez,mary.lopez@acmecorp.io,Executive
+MAC-1920,2026-02-19,kenneth_robinson,fb:60:a4:09:4d:19,Windows 11 Pro 23H2,Avery Tanaka,avery.tanaka@acmecorp.io,Business Development
+LT-1653,,james.young,9f:ff:be:ed:10:a9,Windows 10 Enterprise 21H2,,karen.silva@acmecorp.com,Human Resources
+MAC-9337,2025-12-22,morgan.smith,7f:c5:e2:7e:11:65,Windows 10 Pro 22H2,Harper Torres,harper.torres@acmecorp.io,IT Operations
+DT-9548,2026-01-19,avery.green,09:0f:cf:6c:12:85,ChromeOS 118,William White,william.white@acmecorp.io,IT Operations
+WS-5193,2025-12-26,,f3:4f:be:2d:7f:50,Ubuntu 22.04 LTS,Margaret Hall,margaret.hall@acmecorp.io,Human Resources
+VM-3161,2025-07-29,david.young,b1:e0:62:0a:c1:b7,macOS 13.6 Ventura,Joshua Williams,joshua.williams@acmecorp.com,Executive
+CB-2527,2025-07-13,daniel_lee,52:23:4f:e6:97:86,Fedora 40,,skyler.thompson@acmecorp.com,Product Management
+LNX-6427,2025-10-25,jessica_lee,c6:61:fe:4e:90:a5,Ubuntu 22.04 LTS,Carol Mitchell,carol.mitchell@acmecorp.com,Compliance
+DT-2591,2026-04-13,ashley.gonzalez,,Red Hat Enterprise Linux 9.3,Matthew Moore,matthew.moore@acmecorp.io,DevOps
+LT-3267,2025-04-27,skyler.costa,28:ef:1f:b8:d4:bc,Windows 11 Pro 22H2,Deborah Rodriguez,deborah.rodriguez@acmecorp.com,
+LNX-3419,2026-01-09,michael_miller,c5:61:62:7f:5b:d4,Ubuntu 20.04 LTS,Timothy Lopez,timothy.lopez@acmecorp.com,Data Science
+WS-9138,2025-10-06,kevin_hernandez,e2:b4:a1:a6:be:d3,Red Hat Enterprise Linux 8.9,William Mitchell,william.mitchell@acmecorp.io,Design
+WS-6642,2025-04-13,mlewis,,,Riley Hill,,IT Operations
+LT-1472,2026-01-06,christopher_johnson,4f:30:13:eb:b6:4f,Ubuntu 20.04 LTS,Kenneth Davis,kenneth.davis@acmecorp.com,Customer Support
+LT-8625,2026-01-08,glee,30:99:13:c3:28:1c,Ubuntu 22.04 LTS,Skyler Chen,skyler.chen@acmecorp.io,Data Science
+WS-6464,2025-04-12,joshua.silva,c3:1b:9c:15:a3:4c,macOS 14.3 Sonoma,Taylor Patel,taylor.patel@acmecorp.com,Executive
+VM-2166,2025-08-14,mjackson,ac:2a:f3:19:cc:86,ChromeOS 120,Susan Rivera,susan.rivera@acmecorp.io,IT Operations
+SRV-1924,2025-05-31,kimberly_flores,7c:24:88:dc:a5:2d,Red Hat Enterprise Linux 8.9,Michelle Young,michelle.young@acmecorp.io,Facilities
+DT-2789,2026-02-02,dkim,e1:16:77:66:bf:4f,Windows 11 Enterprise 23H2,Margaret Williams,,Marketing
+DT-4138,2025-12-03,,38:9c:e6:f1:0b:a9,ChromeOS 118,Taylor Patel,taylor.patel@acmecorp.com,Executive
+SRV-8449,2026-02-16,kjohnson,16:82:57:1e:91:66,macOS 13.6 Ventura,,steven.garcia@acmecorp.com,
+SRV-7730,2025-05-27,mjohnson,c5:76:c2:32:a1:f8,ChromeOS 118,Riley Smith,riley.smith@acmecorp.com,Design
+DT-3303,,dmartin,50:09:b1:b4:b5:9a,ChromeOS 120,Morgan Wright,morgan.wright@acmecorp.io,Business Development
+DT-3254,2025-07-19,jmartinez,46:2c:c3:74:d5:7b,Red Hat Enterprise Linux 8.9,John Singh,john.singh@acmecorp.io,Compliance
+VM-9938,2025-06-10,betty.yamamoto,af:74:a0:a2:95:88,Red Hat Enterprise Linux 9.3,Mary Nelson,mary.nelson@acmecorp.com,QA
+MAC-2923,2025-10-01,melissa_silva,8c:4d:60:36:43:5e,,Mary Lopez,mary.lopez@acmecorp.io,Executive
+CB-7154,2025-05-13,,f4:44:f0:bf:5e:c6,Windows 10 Enterprise 21H2,Emily Mitchell,emily.mitchell@acmecorp.com,Security
+VM-5470,2025-09-30,kevin.gonzalez,e0:fa:a6:ea:7e:da,Windows 11 Pro 22H2,Mary Nelson,mary.nelson@acmecorp.com,QA
+MAC-5914,2025-07-29,avery.rivera,e7:e9:15:7d:ca:14,ChromeOS 120,Elizabeth Moore,elizabeth.moore@acmecorp.io,Business Development
+WS-5888,2025-12-04,margaret_jackson,48:ed:e7:2e:39:5c,ChromeOS 118,Taylor Nelson,taylor.nelson@acmecorp.com,Customer Support
+CB-7071,2026-01-16,jtaylor,53:3f:2e:3a:e6:b9,Red Hat Enterprise Linux 9.3,Richard Jackson,richard.jackson@acmecorp.com,Sales
+LT-4830,2025-04-01,lisa_torres,53:4a:5b:1a:d6:9d,Fedora 40,Anthony Young,anthony.young@acmecorp.io,IT Operations
+LNX-9318,2025-12-21,,ff:02:fc:79:6f:f3,Fedora 40,Kenneth Davis,kenneth.davis@acmecorp.com,Customer Support
+LT-9922,2026-01-13,,b2:12:4a:10:98:a9,Windows 11 Pro 22H2,Steven Garcia,steven.garcia@acmecorp.com,Marketing
+MAC-3085,2025-06-29,klopez,b8:12:2f:99:a5:bc,Windows 11 Enterprise 23H2,Susan Nelson,susan.nelson@acmecorp.io,Product Management
+CB-7560,2025-12-10,anthony.king,1d:37:2c:f7:93:da,Ubuntu 22.04 LTS,Jennifer Yamamoto,jennifer.yamamoto@acmecorp.com,Finance
+LT-4978,2025-08-06,ashley.young,77:94:63:00:3c:0c,Windows 10 Pro 22H2,Harper Yamamoto,harper.yamamoto@acmecorp.com,Sales
+MAC-3085,2025-07-17,susan_smith,90:82:22:9d:99:a5,Windows 10 Pro 22H2,Richard Rivera,richard.rivera@acmecorp.io,Product Management
+MAC-3330,2026-01-20,lisa_silva,f2:12:45:f6:4f:eb,ChromeOS 118,Margaret Williams,margaret.williams@acmecorp.com,Marketing
+SRV-5375,2025-11-27,carol_lee,6a:a9:b5:21:4c:8f,Ubuntu 22.04 LTS,Timothy Patel,timothy.patel@acmecorp.com,Executive
+MAC-5118,2026-03-01,timothy_martin,10:8b:d3:2c:fe:79,Ubuntu 24.04 LTS,Skyler Wright,skyler.wright@acmecorp.com,Data Science
+MAC-7021,2026-03-13,mpatel,4e:61:ae:f7:9e:a7,Windows 10 Pro 22H2,Kenneth Ramirez,kenneth.ramirez@acmecorp.io,Sales
+LT-5941,,riley.king,,Windows 11 Enterprise 23H2,Taylor Adams,taylor.adams@acmecorp.com,Design
+VM-4515,2025-07-08,kenneth.berg,62:92:8d:a3:e1:3c,macOS 15.2 Sequoia,Elizabeth Moore,,Business Development
+WS-4764,2025-07-22,erivera,57:24:9f:ad:e3:19,Debian 12,Elizabeth Taylor,,Product Management
+SRV-8277,2025-06-28,kenneth_singh,b6:9f:aa:65:28:ee,Windows 11 Enterprise 23H2,Betty Nelson,betty.nelson@acmecorp.io,Facilities
+SRV-9792,2025-04-02,joseph.anderson,84:ba:c8:5d:a9:a6,Windows 11 Pro 23H2,,sandra.flores@acmecorp.com,Marketing
+WS-1893,2025-06-24,smiller,36:a6:24:9a:ec:cd,macOS 14.3 Sonoma,Charles Ramirez,charles.ramirez@acmecorp.com,Facilities
+VM-9041,2025-05-09,alex_ramirez,78:58:27:f9:3a:ed,Windows 10 Pro 22H2,Skyler White,skyler.white@acmecorp.io,Product Management
+LT-6493,2025-06-28,mlee,1f:2e:6f:47:00:4b,Fedora 40,Kimberly Jackson,kimberly.jackson@acmecorp.io,Compliance
+VM-2680,2025-11-27,hbaker,de:b0:2d:04:ce:41,Windows 11 Pro 22H2,Sandra Flores,sandra.flores@acmecorp.com,Marketing
+LT-5649,2026-03-04,riley.johnson,c9:a2:c3:cf:c3:de,macOS 15.2 Sequoia,Kimberly Martinez,kimberly.martinez@acmecorp.io,Human Resources
+VM-8172,2025-12-03,kevin.rodriguez,,Windows 10 Enterprise 21H2,Quinn Thompson,quinn.thompson@acmecorp.com,Product Management
+CB-6120,2025-09-29,quinn_chen,d9:5c:e8:d9:e6:c4,macOS 15.2 Sequoia,Matthew Miller,,DevOps
+DT-4929,2025-10-01,andrew.white,f7:bc:39:f6:28:48,ChromeOS 120,Morgan Wright,morgan.wright@acmecorp.io,Business Development
+LNX-6238,2025-06-21,donald_green,27:9f:1b:af:05:f0,Debian 12,Matthew Miller,matthew.miller@acmecorp.io,DevOps
+SRV-9008,2026-04-11,jmitchell,85:1f:f2:56:1a:95,Windows 11 Pro 23H2,James Campbell,james.campbell@acmecorp.io,Research
+CB-1749,2025-06-18,casey.taylor,59:4d:e4:bd:59:85,macOS 14.3 Sonoma,Timothy Moore,timothy.moore@acmecorp.io,Finance
+DT-2388,2025-06-29,esingh,d3:c4:79:e1:55:6b,Ubuntu 20.04 LTS,,matthew.miller@acmecorp.io,DevOps
+SRV-5944,2025-11-26,timothy_silva,c7:f2:86:4a:de:06,Fedora 40,Alex Walker,alex.walker@acmecorp.io,IT Operations
+DT-9540,2025-06-07,casey_ramirez,8b:ab:8a:88:32:82,Red Hat Enterprise Linux 9.3,Paul Davis,paul.davis@acmecorp.io,Marketing
+LNX-7929,2025-11-08,barbara_lee,,,,ashley.taylor@acmecorp.com,Marketing
+LNX-2548,2025-12-05,john_johnson,6f:3e:3d:2c:42:c0,macOS 15.2 Sequoia,Patricia Thomas,patricia.thomas@acmecorp.com,Marketing
+VM-7018,2025-09-09,sroberts,a5:83:52:25:8d:1f,Ubuntu 22.04 LTS,Riley Jones,riley.jones@acmecorp.io,DevOps
+SRV-8277,2025-06-28,kenneth_singh,b6:9f:aa:65:28:ee,Windows 11 Enterprise 23H2,Betty Nelson,betty.nelson@acmecorp.io,Facilities
+LNX-8218,2026-04-29,kharris,a8:c8:01:fb:f4:df,Windows 11 Enterprise 23H2,Kenneth Hernandez,,Legal
+WS-3549,2025-07-29,daniel_perez,1c:2e:bb:ae:29:eb,Ubuntu 24.04 LTS,Margaret Clark,margaret.clark@acmecorp.io,
+MAC-9791,2025-10-12,khall,e0:61:47:12:62:0c,macOS 14.3 Sonoma,Harper Torres,harper.torres@acmecorp.io,IT Operations
+VM-2275,2025-09-11,mwilliams,15:cf:3c:6c:ea:4c,macOS 14.3 Sonoma,Michelle Wright,,Marketing
+MAC-7807,2025-06-17,,42:07:58:19:9d:31,macOS 15.2 Sequoia,Michael Miller,michael.miller@acmecorp.io,DevOps
+CB-9233,2026-01-07,rramirez,cd:a6:3d:46:a4:6d,macOS 15.2 Sequoia,Emily Mitchell,emily.mitchell@acmecorp.com,Security
+CB-9281,2026-02-04,skyler.nguyen,c0:50:08:f9:29:03,,Skyler Thompson,skyler.thompson@acmecorp.com,Product Management
+MAC-3085,2025-07-17,susan_smith,90:82:22:9d:99:a5,Windows 10 Pro 22H2,Richard Rivera,richard.rivera@acmecorp.io,Product Management
+MAC-3463,2025-08-01,donna_white,ed:6a:8d:1b:63:39,Debian 12,Harper Torres,harper.torres@acmecorp.io,IT Operations
+MAC-2395,2025-09-19,dpatel,1a:5a:50:0e:f8:3b,macOS 14.3 Sonoma,Deborah Rodriguez,deborah.rodriguez@acmecorp.com,Procurement
+MAC-7594,2026-01-02,christopher.anderson,d3:66:c0:70:25:f1,Windows 11 Pro 22H2,Sandra Lee,sandra.lee@acmecorp.com,Engineering
+DT-7229,2025-09-07,kthompson,41:10:1e:8f:45:38,Fedora 40,Skyler Wright,skyler.wright@acmecorp.com,Data Science
+CB-9897,2025-06-07,quinn_hernandez,75:2c:d2:fa:6e:f2,macOS 13.6 Ventura,,sandra.harris@acmecorp.io,Design
+MAC-2395,2025-09-19,dpatel,1a:5a:50:0e:f8:3b,macOS 14.3 Sonoma,Deborah Rodriguez,deborah.rodriguez@acmecorp.com,Procurement
+DT-2388,2025-06-29,esingh,d3:c4:79:e1:55:6b,Ubuntu 20.04 LTS,,matthew.miller@acmecorp.io,DevOps
+MAC-7502,2025-05-04,atanaka,00:24:c5:aa:10:97,macOS 13.6 Ventura,Alex Walker,alex.walker@acmecorp.io,IT Operations
+CB-5026,2025-11-09,patricia_allen,1a:38:c4:bb:ee:14,macOS 15.2 Sequoia,Sandra Flores,sandra.flores@acmecorp.com,Marketing
+SRV-8999,2025-12-28,michelle_walker,6b:73:a4:b4:88:d8,Windows 11 Enterprise 23H2,William White,william.white@acmecorp.io,IT Operations
+DT-3653,2025-05-17,qjackson,21:60:ea:2c:29:c8,Ubuntu 24.04 LTS,Michael Miller,michael.miller@acmecorp.io,DevOps
+CB-6363,2026-01-15,kjohnson,43:f2:b1:d7:e3:0a,Windows 11 Enterprise 23H2,,kevin.moore@acmecorp.com,Business Development
+LT-3290,2025-11-05,alee,e3:ea:9b:43:9c:57,macOS 14.3 Sonoma,Christopher Young,christopher.young@acmecorp.com,Finance
+LNX-3399,2026-02-03,william_rivera,59:4e:52:79:3b:15,Windows 10 Enterprise 21H2,George Young,george.young@acmecorp.com,Design
+MAC-4770,2025-11-04,mark.wright,3e:0c:cf:ff:4a:ea,Windows 10 Enterprise 21H2,,thomas.sanchez@acmecorp.com,Data Science
+VM-1096,2025-12-02,timothy_torres,e2:ad:39:f5:14:47,Windows 10 Pro 22H2,Nancy Jackson,nancy.jackson@acmecorp.com,Facilities
+DT-9229,2025-06-22,emily.king,8e:64:0b:2a:e4:2c,Red Hat Enterprise Linux 9.3,Joshua Taylor,joshua.taylor@acmecorp.com,Facilities
+WS-8451,2025-10-08,cramirez,06:91:b0:b3:9d:e4,Windows 11 Enterprise 23H2,Richard Kim,richard.kim@acmecorp.io,DevOps
+WS-9673,2025-04-22,mcampbell,2c:49:6a:9b:f3:ab,Red Hat Enterprise Linux 9.3,Robert Allen,robert.allen@acmecorp.com,Customer Support
+VM-5616,2025-07-13,david.gonzalez,94:fb:15:9a:9b:fc,Fedora 40,Riley Sanchez,riley.sanchez@acmecorp.com,Legal
+LT-8155,2025-08-31,kberg,fb:7d:0e:3d:8d:fc,Windows 11 Enterprise 23H2,Linda Muller,linda.muller@acmecorp.com,Compliance
+DT-6403,2025-08-29,jdavis,08:84:53:1d:4a:a3,Windows 10 Enterprise 21H2,Sandra King,,Design
+MAC-2395,2025-09-19,dpatel,1a:5a:50:0e:f8:3b,macOS 14.3 Sonoma,Deborah Rodriguez,deborah.rodriguez@acmecorp.com,Procurement
+MAC-3616,2025-08-24,harper.costa,4f:71:60:3a:d5:eb,Windows 10 Pro 22H2,Charles Ramirez,charles.ramirez@acmecorp.com,Facilities
+CB-3851,2025-09-15,jking,9b:0e:3c:71:41:48,Ubuntu 24.04 LTS,Deborah Rodriguez,deborah.rodriguez@acmecorp.com,Procurement
+CB-4762,2026-04-20,timothy.ramirez,10:1e:f0:3c:81:16,Windows 11 Pro 23H2,James Perez,james.perez@acmecorp.com,Customer Support
+DT-5000,2025-05-21,jennifer_martinez,b2:b4:52:7b:22:32,Windows 11 Pro 23H2,Riley Williams,riley.williams@acmecorp.io,Product Management
+LNX-8430,2025-04-23,susan_costa,f3:bb:5e:e1:36:5c,Red Hat Enterprise Linux 9.3,Susan Rivera,susan.rivera@acmecorp.io,IT Operations
+SRV-6269,2026-03-04,acarter,14:2a:a7:fc:3b:c5,Ubuntu 24.04 LTS,Nancy Carter,nancy.carter@acmecorp.com,Design
+VM-8238,2026-03-25,taylor_walker,06:fb:35:ca:e0:2b,Red Hat Enterprise Linux 9.3,Avery Tanaka,avery.tanaka@acmecorp.io,Business Development
+SRV-5853,2026-01-18,jyamamoto,d9:ff:8e:8b:cc:b6,Red Hat Enterprise Linux 9.3,Joseph Baker,joseph.baker@acmecorp.io,Sales
+WS-5978,2025-08-18,david.johnson,22:ff:0d:5b:c3:a7,Windows 10 Pro 22H2,Jennifer Yamamoto,jennifer.yamamoto@acmecorp.com,Finance
+CB-3142,2025-05-26,steven_taylor,09:10:dc:3c:c4:e6,Red Hat Enterprise Linux 9.3,Alex Walker,,IT Operations
+LNX-1857,2025-05-03,mrodriguez,f9:38:fb:f0:f3:50,Red Hat Enterprise Linux 9.3,Kenneth Ramirez,kenneth.ramirez@acmecorp.io,Sales
+VM-7081,2025-11-16,emily.williams,b2:0d:ae:c2:31:db,Ubuntu 20.04 LTS,Ashley Taylor,,Marketing
+CB-2929,2025-05-12,kdavis,a6:13:eb:d8:d7:88,,Morgan Green,,Human Resources
+MAC-7149,2025-08-22,cwilson,ad:55:99:ba:df:67,Windows 11 Enterprise 23H2,Deborah Silva,deborah.silva@acmecorp.com,Business Development
+LT-1527,2026-01-04,jennifer_rivera,ac:8b:22:f3:da:6b,Windows 11 Enterprise 23H2,Skyler Chen,skyler.chen@acmecorp.io,Data Science
+LNX-6060,2025-09-29,dallen,5c:09:5f:ff:6d:ef,ChromeOS 118,Skyler Carter,skyler.carter@acmecorp.com,Legal
+SRV-6967,2025-08-05,sandra.martinez,99:de:d2:a3:20:68,macOS 13.6 Ventura,Karen Silva,karen.silva@acmecorp.com,Human Resources
+SRV-5708,2026-02-12,jpatel,df:d8:12:67:51:8b,macOS 13.6 Ventura,Quinn King,quinn.king@acmecorp.io,Finance
+MAC-5632,2025-08-24,patricia.tanaka,98:20:d0:ba:2e:cb,Windows 10 Enterprise 21H2,Richard Rivera,richard.rivera@acmecorp.io,Product Management
+SRV-7965,2025-03-29,thomas.young,3e:a0:a8:c7:78:d8,Windows 10 Pro 22H2,Thomas Sanchez,thomas.sanchez@acmecorp.com,Data Science
+VM-4674,2025-07-30,linda_lee,7e:8e:4a:b9:f3:bc,Windows 11 Pro 23H2,Richard Jackson,richard.jackson@acmecorp.com,
+VM-4839,2025-05-11,kthomas,9e:b9:3e:79:e2:c6,,Amanda Ramirez,amanda.ramirez@acmecorp.com,Finance
+WS-8225,2025-12-30,riley.muller,a2:d0:11:8c:29:fb,Red Hat Enterprise Linux 8.9,Riley Jones,riley.jones@acmecorp.io,DevOps
+MAC-7284,2025-05-07,rthompson,a7:e8:0e:1a:5e:e3,Windows 10 Enterprise 21H2,,paul.davis@acmecorp.io,Marketing
+SRV-3063,2025-08-08,deborah_singh,d2:a3:e7:f4:44:85,Ubuntu 22.04 LTS,Robert Williams,robert.williams@acmecorp.com,Data Science
+MAC-8361,2025-07-11,mary_silva,75:2d:ec:65:86:56,,Mary Lopez,mary.lopez@acmecorp.io,Executive
+MAC-1132,2026-02-28,,e8:fd:3c:72:68:61,macOS 13.6 Ventura,Joseph Baker,joseph.baker@acmecorp.io,Sales
+LT-8269,2025-12-06,richard.clark,4a:0e:94:86:78:e6,Ubuntu 20.04 LTS,Emily Mitchell,emily.mitchell@acmecorp.com,Security
+CB-9619,2025-05-10,srivera,83:25:30:1e:1a:aa,Debian 12,Taylor Patel,taylor.patel@acmecorp.com,Executive
+DT-8135,2026-04-06,,c3:9a:ca:bd:43:15,macOS 13.6 Ventura,Emily Mitchell,emily.mitchell@acmecorp.com,Security
+LNX-9697,2025-08-01,tdavis,41:ff:8f:b8:dc:90,macOS 13.6 Ventura,Joshua Taylor,joshua.taylor@acmecorp.com,Facilities
+LT-2653,2025-04-17,timothy_martinez,e1:1b:60:4c:1b:75,Debian 12,William Chen,william.chen@acmecorp.com,QA
+SRV-4814,2025-09-15,ascott,39:4b:3f:b2:2f:68,macOS 15.2 Sequoia,Mary Nelson,mary.nelson@acmecorp.com,QA
+DT-2143,2025-07-05,james_king,27:7e:ff:30:a8:0d,Windows 10 Pro 22H2,Susan Nelson,susan.nelson@acmecorp.io,Product Management
+LT-4125,,anelson,89:02:a8:16:e7:a6,Windows 10 Enterprise 21H2,Kenneth Hernandez,,Legal
+VM-1096,2025-07-23,mgarcia,7a:cc:2d:0a:6a:53,Red Hat Enterprise Linux 9.3,Timothy Patel,timothy.patel@acmecorp.com,Executive
+SRV-6169,2025-04-18,karen_berg,b7:31:bc:66:fa:e4,Debian 12,Carol Adams,carol.adams@acmecorp.com,Sales
+MAC-8972,2025-09-19,jennifer_williams,ed:72:4f:fd:2a:94,Windows 11 Enterprise 23H2,Kimberly Hernandez,kimberly.hernandez@acmecorp.io,Research
+VM-1096,2025-07-23,mgarcia,7a:cc:2d:0a:6a:53,Red Hat Enterprise Linux 9.3,Timothy Patel,timothy.patel@acmecorp.com,Executive
+WS-5712,2026-01-26,jgarcia,98:a0:e8:e6:87:ae,macOS 15.2 Sequoia,Susan Nelson,susan.nelson@acmecorp.io,Product Management
+DT-2013,2025-07-30,,06:57:f4:eb:cf:f9,Ubuntu 20.04 LTS,Sandra Lee,sandra.lee@acmecorp.com,Engineering
+MAC-5450,2026-04-22,jordan_johnson,0d:6b:f6:4a:7b:df,ChromeOS 118,Joshua Taylor,joshua.taylor@acmecorp.com,Facilities
+WS-6400,2026-02-10,myoung,,macOS 14.3 Sonoma,Carol Mitchell,carol.mitchell@acmecorp.com,Compliance
+MAC-4263,2025-04-29,ayamamoto,94:12:f9:cc:f8:f9,Windows 11 Pro 22H2,Jessica Anderson,jessica.anderson@acmecorp.com,Finance
+CB-6995,2025-08-30,dadams,df:0a:52:93:62:f0,macOS 14.3 Sonoma,William Chen,william.chen@acmecorp.com,QA
+VM-5012,2025-05-28,avery_jackson,d5:b8:f1:52:6a:90,Windows 11 Enterprise 23H2,Avery Tanaka,avery.tanaka@acmecorp.io,Business Development
+WS-2746,2025-08-20,susan.scott,b7:85:b6:51:59:10,Ubuntu 22.04 LTS,Paul Davis,paul.davis@acmecorp.io,Marketing
+SRV-7274,2025-10-30,deborah_muller,4d:35:19:e0:ea:38,Windows 10 Pro 22H2,Sandra King,,Design
+LNX-7240,2025-10-26,crivera,ff:32:4e:ba:ab:46,macOS 14.5 Sonoma,Taylor Patel,taylor.patel@acmecorp.com,Executive
+CB-6280,2025-12-04,jmoore,d4:b8:7d:4d:d7:74,Red Hat Enterprise Linux 8.9,Robert Muller,robert.muller@acmecorp.com,Design
+DT-8988,2026-04-14,deborah_smith,23:2b:ad:a1:cd:54,Red Hat Enterprise Linux 9.3,William Mitchell,william.mitchell@acmecorp.io,Design
+CB-7708,2025-04-29,aking,9b:a0:b0:04:8f:4b,Fedora 40,Timothy Patel,timothy.patel@acmecorp.com,Executive
+SRV-6169,2025-04-18,karen_berg,b7:31:bc:66:fa:e4,Debian 12,Carol Adams,carol.adams@acmecorp.com,Sales
+MAC-9540,2025-03-29,margaret.allen,be:84:b5:3f:18:3f,Windows 11 Pro 23H2,Richard Jackson,richard.jackson@acmecorp.com,Sales
+DT-4948,2025-06-12,casey.hill,91:47:c1:7e:35:a7,macOS 14.5 Sonoma,Matthew Smith,matthew.smith@acmecorp.io,Customer Support
+DT-3347,2026-03-13,arodriguez,27:bd:ce:ca:87:ff,Fedora 40,John Martin,john.martin@acmecorp.io,Sales
+WS-9149,2026-02-23,sandra_rodriguez,3c:6c:e9:f2:10:50,Ubuntu 20.04 LTS,Sandra Harris,sandra.harris@acmecorp.io,Design
+WS-9719,2026-04-09,lwhite,9b:96:f8:0e:49:48,Red Hat Enterprise Linux 8.9,,kimberly.hernandez@acmecorp.io,Research
+CB-6663,2026-04-28,daniel.jones,9e:e7:ac:c1:f3:43,ChromeOS 120,John Singh,john.singh@acmecorp.io,Compliance
+CB-2562,2025-06-14,anthony.harris,ad:17:e2:8e:2d:54,Ubuntu 24.04 LTS,Karen Silva,karen.silva@acmecorp.com,Human Resources
+VM-7812,2025-04-07,,60:f3:09:3d:5c:09,macOS 14.5 Sonoma,Steven Garcia,steven.garcia@acmecorp.com,Marketing
+MAC-5508,2025-11-16,john.young,5c:d4:0c:a2:c3:83,Windows 10 Pro 22H2,Robert Muller,robert.muller@acmecorp.com,Design
+LT-8679,2025-10-03,pflores,1d:98:c7:32:a3:48,Ubuntu 22.04 LTS,Kenneth Hernandez,kenneth.hernandez@acmecorp.com,Legal
+MAC-9777,2025-07-03,steven_carter,3a:89:1f:a2:ed:d0,Windows 11 Pro 23H2,Timothy Brown,timothy.brown@acmecorp.com,Human Resources
+DT-1046,2025-12-24,michelle.chen,d0:e4:2a:68:48:bf,macOS 15.2 Sequoia,Richard Jackson,richard.jackson@acmecorp.com,Sales
+MAC-9984,,mflores,55:00:1e:f6:8b:80,Red Hat Enterprise Linux 9.3,Kevin Young,kevin.young@acmecorp.com,Design
+DT-8657,,ajones,3e:47:8f:dd:6b:a2,Ubuntu 22.04 LTS,Charles Ramirez,charles.ramirez@acmecorp.com,Facilities
+SRV-5571,2025-11-06,joshua.perez,44:01:f3:02:04:58,Debian 12,Susan Nelson,susan.nelson@acmecorp.io,Product Management
+VM-2874,2025-05-21,lthompson,b7:c6:5a:04:3f:ec,macOS 14.5 Sonoma,Timothy Perez,timothy.perez@acmecorp.com,
+DT-2213,2026-01-21,dgreen,71:77:fc:b9:12:8f,macOS 14.5 Sonoma,,karen.kim@acmecorp.com,Product Management
+SRV-1111,2025-08-20,richard_nelson,59:21:41:21:41:84,macOS 14.3 Sonoma,Timothy Moore,timothy.moore@acmecorp.io,Finance
+SRV-6942,2025-05-10,donna_taylor,e8:01:da:1a:a5:dd,Red Hat Enterprise Linux 8.9,Carol Mitchell,carol.mitchell@acmecorp.com,Compliance
+SRV-8642,,pmoore,a1:02:c8:63:ab:29,Windows 11 Pro 23H2,Carol Green,carol.green@acmecorp.io,Research
+DT-1841,2026-02-04,robert_green,f5:dd:0c:ab:80:7e,macOS 14.3 Sonoma,Karen Kim,karen.kim@acmecorp.com,Product Management
+DT-3218,2025-03-28,mark.carter,3f:2b:1f:11:c1:a0,Windows 11 Enterprise 23H2,Timothy Brown,timothy.brown@acmecorp.com,Human Resources
+MAC-5891,2026-03-27,patricia.scott,c3:cd:31:d2:77:05,Fedora 40,Harper Yamamoto,harper.yamamoto@acmecorp.com,Sales
+CB-3880,2025-09-09,emily.gonzalez,22:63:40:83:b5:d7,Fedora 40,Sandra Lee,sandra.lee@acmecorp.com,
+MAC-7698,2025-05-31,karen_nguyen,4b:f0:9e:af:95:bc,ChromeOS 120,Margaret Hall,margaret.hall@acmecorp.io,Human Resources
+MAC-1266,2026-04-02,richard_gonzalez,23:ae:60:f3:ef:a9,Ubuntu 22.04 LTS,John Martin,john.martin@acmecorp.io,Sales
+WS-5978,2025-08-19,james.green,ee:6d:7a:f6:a9:c0,macOS 15.2 Sequoia,William Mitchell,,
+WS-2746,2025-08-20,susan.scott,b7:85:b6:51:59:10,Ubuntu 22.04 LTS,Paul Davis,paul.davis@acmecorp.io,Marketing
+SRV-6016,2025-05-18,michelle.chen,6b:9c:e9:7a:bd:be,ChromeOS 120,Richard Kim,richard.kim@acmecorp.io,DevOps
+MAC-2330,2026-02-22,rwright,a2:db:7d:17:60:96,Ubuntu 22.04 LTS,Lisa Moore,lisa.moore@acmecorp.com,IT Operations
+LT-8405,2025-08-22,jchen,21:55:c6:bf:ff:ed,Ubuntu 20.04 LTS,Mark Rodriguez,mark.rodriguez@acmecorp.io,Legal
+LNX-5295,2025-07-05,susan.anderson,78:ca:6f:9c:d9:c1,Ubuntu 20.04 LTS,Margaret Hall,margaret.hall@acmecorp.io,Human Resources
+CB-8581,2025-07-05,,ac:da:e6:ef:dd:d1,Debian 12,Sarah Robinson,sarah.robinson@acmecorp.com,Marketing
+CB-8204,2026-03-18,steven_allen,8d:74:32:3c:24:b8,,Joshua Williams,joshua.williams@acmecorp.com,Executive
+SRV-4310,2025-12-10,joshua_rodriguez,85:04:99:90:b1:ce,Windows 11 Pro 23H2,John Singh,john.singh@acmecorp.io,Compliance
+WS-9889,2025-04-24,donald_anderson,ef:ec:ae:2b:a0:60,Red Hat Enterprise Linux 8.9,Betty Nelson,betty.nelson@acmecorp.io,Facilities
+SRV-5938,2025-11-24,james_young,ad:73:d6:d9:ce:99,Windows 11 Pro 23H2,Skyler Chen,,Data Science
+DT-3444,2025-06-25,atanaka,68:c8:20:c5:60:f3,Fedora 40,Christopher Young,christopher.young@acmecorp.com,Finance
+MAC-9817,,ashley.johnson,c5:91:69:77:95:23,Ubuntu 20.04 LTS,Joseph Kim,joseph.kim@acmecorp.com,Security
+SRV-2940,2026-02-22,donald.mitchell,69:42:69:9e:dd:f3,Ubuntu 24.04 LTS,Sandra Harris,sandra.harris@acmecorp.io,Design
+SRV-7888,2025-09-13,betty.hill,fb:eb:ec:14:2e:93,Fedora 40,Kenneth Davis,kenneth.davis@acmecorp.com,Customer Support
+LT-8705,2026-01-30,barbara_berg,ea:c4:5d:30:c9:16,macOS 15.2 Sequoia,Kimberly Martinez,kimberly.martinez@acmecorp.io,Human Resources
+WS-7455,2026-01-08,anthony_carter,bc:27:35:a6:d1:e6,macOS 14.5 Sonoma,Skyler Thompson,skyler.thompson@acmecorp.com,Product Management
+MAC-2294,2025-11-05,cgonzalez,,Windows 10 Enterprise 21H2,Elizabeth Moore,elizabeth.moore@acmecorp.io,Business Development
+LT-1977,2025-04-29,dwalker,57:09:33:5a:96:3f,Red Hat Enterprise Linux 9.3,Anthony Young,anthony.young@acmecorp.io,
+WS-8575,2026-01-09,quinn_baker,18:34:c7:9d:e3:1a,Windows 11 Pro 22H2,Robert Allen,robert.allen@acmecorp.com,Customer Support
+DT-7666,2026-04-21,james.perez,20:70:31:55:55:16,Windows 10 Pro 22H2,Timothy Brown,timothy.brown@acmecorp.com,Human Resources
+WS-6221,2025-09-22,smiller,07:cd:a1:06:c7:6c,Windows 11 Enterprise 23H2,Riley Jones,riley.jones@acmecorp.io,DevOps
+WS-9889,2025-04-24,donald_anderson,ef:ec:ae:2b:a0:60,Red Hat Enterprise Linux 8.9,Betty Nelson,betty.nelson@acmecorp.io,Facilities
+MAC-4443,2025-06-06,steven_nguyen,77:0a:3f:9e:79:db,Windows 11 Enterprise 23H2,,kevin.young@acmecorp.com,Design
+LNX-1452,2025-12-29,joshua_lewis,44:8e:a2:14:d4:93,macOS 14.3 Sonoma,Elizabeth Taylor,elizabeth.taylor@acmecorp.com,Product Management
+LNX-6105,2025-12-23,brian.campbell,c3:a4:5d:e2:03:21,Windows 11 Enterprise 23H2,Richard Kim,,DevOps
+LT-9882,2025-06-30,alex.silva,28:da:ef:9f:54:65,macOS 15.2 Sequoia,Matthew Moore,matthew.moore@acmecorp.io,DevOps
+LNX-4559,2025-03-25,nsanchez,e1:d8:dd:4f:f6:0a,Red Hat Enterprise Linux 8.9,Michelle Young,michelle.young@acmecorp.io,Facilities
+DT-1641,2026-01-30,smartin,f6:24:aa:45:f0:64,macOS 14.5 Sonoma,,kenneth.hernandez@acmecorp.com,Legal
+VM-4937,2025-10-09,nharris,24:d1:13:3f:c5:53,Red Hat Enterprise Linux 8.9,Quinn King,quinn.king@acmecorp.io,Finance
+WS-5262,2025-05-12,padams,7e:7c:f4:11:b9:0e,Windows 10 Enterprise 21H2,Nancy Jackson,nancy.jackson@acmecorp.com,Facilities
+VM-2695,2025-05-25,james.davis,c4:cb:29:60:d8:54,macOS 13.6 Ventura,Patricia Brown,patricia.brown@acmecorp.io,Research
+CB-7086,2025-10-01,skyler.campbell,b0:49:89:6b:cb:9d,,Richard Jackson,richard.jackson@acmecorp.com,Sales
+SRV-3449,2025-05-29,margaret.hernandez,44:65:f9:5d:38:e6,macOS 14.5 Sonoma,Kimberly Anderson,,Engineering
+SRV-9394,2025-10-02,harper.flores,55:28:96:2b:c1:3f,Ubuntu 22.04 LTS,,sandra.king@acmecorp.io,Design
+DT-1502,2025-04-10,kevin.nguyen,03:c0:88:f8:f2:ac,Ubuntu 22.04 LTS,Jessica Anderson,jessica.anderson@acmecorp.com,Finance
+MAC-4684,2025-10-18,dtanaka,01:e9:cd:47:0d:3e,macOS 13.6 Ventura,Deborah Rodriguez,deborah.rodriguez@acmecorp.com,Procurement
+DT-1243,2025-08-29,kevin.gonzalez,a4:08:b8:17:a6:e3,Debian 12,Sandra Flores,sandra.flores@acmecorp.com,Marketing
+SRV-9327,2025-08-29,casey.hall,96:63:49:10:41:fe,Ubuntu 24.04 LTS,Riley Jones,riley.jones@acmecorp.io,DevOps
+CB-5873,2026-03-01,paul.thomas,2d:36:de:0e:52:a7,macOS 13.6 Ventura,William Chen,william.chen@acmecorp.com,QA
+MAC-2292,2025-07-30,ashley_garcia,72:21:af:c1:c3:df,macOS 14.3 Sonoma,Jennifer Yamamoto,jennifer.yamamoto@acmecorp.com,Finance
+WS-1154,2025-04-13,andrew.white,c2:00:9f:1f:61:c6,Ubuntu 22.04 LTS,Richard Jackson,richard.jackson@acmecorp.com,Sales
+CB-8398,2026-01-06,jwright,97:70:ff:e9:4b:91,Windows 11 Pro 22H2,Susan Nelson,susan.nelson@acmecorp.io,Product Management
+WS-5011,2025-08-28,syoung,c0:1e:aa:4e:6b:73,Windows 11 Pro 22H2,Kevin Miller,kevin.miller@acmecorp.io,Design
+LNX-4768,2025-05-27,william_johnson,d8:f2:b2:c8:c8:24,Ubuntu 24.04 LTS,Timothy Lopez,timothy.lopez@acmecorp.com,Data Science
+WS-1464,2025-04-09,riley.patel,9b:ea:53:46:e2:f7,Windows 10 Enterprise 21H2,Paul Davis,paul.davis@acmecorp.io,Marketing
+LNX-2180,2025-07-09,alex.yamamoto,da:56:1c:31:b6:f2,Windows 11 Pro 22H2,Deborah Rodriguez,deborah.rodriguez@acmecorp.com,Procurement
+DT-5982,2025-10-05,lthomas,58:c0:2d:ed:c3:8c,Fedora 40,Kenneth Hernandez,kenneth.hernandez@acmecorp.com,Legal
+MAC-7691,2026-01-04,,f5:8c:30:5c:c4:f7,Red Hat Enterprise Linux 8.9,Thomas Sanchez,thomas.sanchez@acmecorp.com,Data Science
+LNX-9950,2026-01-25,bjohnson,fa:20:3f:6a:3c:5c,macOS 15.2 Sequoia,,melissa.martinez@acmecorp.com,Legal
+WS-4189,2026-02-06,thomas.yamamoto,3f:98:ba:57:d8:00,Windows 11 Pro 22H2,Skyler Chen,skyler.chen@acmecorp.io,Data Science
+SRV-3390,2025-08-21,dcosta,6b:32:16:79:12:60,macOS 14.5 Sonoma,Robert Allen,robert.allen@acmecorp.com,Customer Support
+LT-5382,2025-09-25,ttaylor,53:cc:e9:2a:82:d9,Windows 10 Enterprise 21H2,Matthew Moore,matthew.moore@acmecorp.io,DevOps
+CB-5133,2025-04-29,kevin_adams,d6:4e:a1:de:c2:0d,macOS 14.3 Sonoma,Skyler Thompson,skyler.thompson@acmecorp.com,Product Management
+VM-1282,2026-03-15,lroberts,73:8c:05:32:c1:71,Windows 10 Pro 22H2,Lisa Moore,lisa.moore@acmecorp.com,IT Operations
+CB-9683,2025-08-22,daniel_hall,8a:32:18:57:a2:c7,ChromeOS 118,Richard Jackson,richard.jackson@acmecorp.com,Sales
+DT-5906,,elizabeth.nelson,88:1b:bd:7f:d6:ea,Ubuntu 20.04 LTS,Sandra King,sandra.king@acmecorp.io,Design
+VM-7114,2026-01-02,cgarcia,a0:2e:28:27:7a:2f,Windows 11 Pro 22H2,Morgan Wright,morgan.wright@acmecorp.io,Business Development
+CB-8348,2025-09-24,skyler.campbell,3f:cf:07:61:03:d9,Ubuntu 20.04 LTS,Jessica Anderson,jessica.anderson@acmecorp.com,Finance
+LNX-6529,2025-05-14,joshua.lewis,73:59:26:bb:44:b4,Red Hat Enterprise Linux 8.9,Mary Lopez,mary.lopez@acmecorp.io,Executive
+CB-6663,2025-07-27,cdavis,96:87:6d:01:c9:6f,ChromeOS 120,Sandra Lee,,Engineering
+MAC-7179,2026-04-26,lmartin,b3:5f:cd:b5:04:33,macOS 14.5 Sonoma,Carol Adams,carol.adams@acmecorp.com,Sales
+LT-6228,,tanderson,99:ba:db:5d:89:37,Fedora 40,Carol Adams,carol.adams@acmecorp.com,Sales
+MAC-7421,2026-03-04,jrodriguez,a9:10:52:65:f5:88,Debian 12,Taylor Patel,taylor.patel@acmecorp.com,Executive
+DT-8371,2025-10-07,smitchell,37:0a:40:4f:b0:06,macOS 14.3 Sonoma,,carol.green@acmecorp.io,Research
+VM-2501,2025-12-02,jcarter,4e:5f:7f:8f:3a:86,macOS 14.3 Sonoma,Jessica Anderson,jessica.anderson@acmecorp.com,Finance
+LNX-2530,2025-08-15,richard_yamamoto,4c:75:3d:43:cd:13,macOS 14.5 Sonoma,Kimberly Jackson,kimberly.jackson@acmecorp.io,Compliance
+LNX-8159,2025-08-04,kenneth.anderson,f5:1f:da:1a:9b:38,macOS 13.6 Ventura,Mark Nguyen,mark.nguyen@acmecorp.io,Engineering
+CB-5133,2025-04-29,kevin_adams,d6:4e:a1:de:c2:0d,macOS 14.3 Sonoma,Skyler Thompson,skyler.thompson@acmecorp.com,Product Management
+DT-7284,2025-11-11,taylor_white,be:79:8d:6b:c4:2c,Windows 10 Enterprise 21H2,Ashley Taylor,ashley.taylor@acmecorp.com,
+SRV-2052,2026-01-22,mark.silva,af:9a:f2:67:4e:16,Red Hat Enterprise Linux 8.9,Taylor Nelson,taylor.nelson@acmecorp.com,Customer Support
+SRV-3594,2025-11-03,mark_green,df:22:f7:d6:0b:55,Windows 10 Enterprise 21H2,Richard Kim,richard.kim@acmecorp.io,DevOps
+VM-6928,2025-10-08,paul_tanaka,54:e0:c4:c7:cd:8b,Windows 11 Pro 23H2,Harper Torres,harper.torres@acmecorp.io,IT Operations
+MAC-6576,2025-08-15,dtaylor,97:89:3c:57:72:17,Ubuntu 24.04 LTS,,william.mitchell@acmecorp.io,Design
+LNX-5331,2026-04-03,jessica.kim,00:b1:bc:a6:2a:87,Red Hat Enterprise Linux 8.9,Riley Smith,riley.smith@acmecorp.com,Design
+LNX-1100,2026-01-07,slopez,36:c3:83:69:e2:70,macOS 14.5 Sonoma,Jessica Anderson,jessica.anderson@acmecorp.com,Finance
+LT-2816,2025-09-19,quinn.walker,eb:5e:5a:60:fb:5c,Windows 11 Pro 23H2,Joseph Rodriguez,joseph.rodriguez@acmecorp.io,Marketing
+LNX-1258,2026-03-24,sandra_costa,33:46:06:33:c1:c4,,Harper Torres,harper.torres@acmecorp.io,IT Operations
+LNX-7521,2025-12-13,kenneth.hill,04:36:ad:2b:67:47,Fedora 40,Alex Baker,alex.baker@acmecorp.io,Business Development
+LNX-8247,2025-06-12,mary.kim,97:34:d4:48:00:72,,Skyler Carter,skyler.carter@acmecorp.com,Legal
+DT-9095,2025-05-13,jordan.berg,38:72:34:90:b6:27,Windows 10 Pro 22H2,Mary Lopez,mary.lopez@acmecorp.io,Executive
+MAC-2292,2025-07-30,ashley_garcia,72:21:af:c1:c3:df,macOS 14.3 Sonoma,Jennifer Yamamoto,jennifer.yamamoto@acmecorp.com,Finance
+CB-7815,2025-11-17,mcampbell,39:da:8e:4a:2e:a5,macOS 15.2 Sequoia,Kenneth Ramirez,kenneth.ramirez@acmecorp.io,Sales
+SRV-7163,2025-06-08,taylor.adams,fe:fc:75:c4:2a:d7,macOS 14.3 Sonoma,Robert Perez,robert.perez@acmecorp.com,
+CB-4697,2025-08-30,harper.davis,b8:47:96:eb:49:d7,macOS 14.3 Sonoma,,carol.mitchell@acmecorp.com,Compliance
+VM-1715,2025-05-08,nancy_brown,25:f4:50:0f:4b:bb,macOS 14.3 Sonoma,Riley Hill,riley.hill@acmecorp.io,IT Operations
+VM-3977,2026-02-17,bmartin,ac:e3:06:92:38:4f,Windows 11 Pro 22H2,Betty Moore,betty.moore@acmecorp.com,IT Operations
+WS-7590,2025-09-09,morgan_taylor,74:d8:50:8b:2f:c1,Windows 10 Enterprise 21H2,Robert Rivera,robert.rivera@acmecorp.com,Product Management
+VM-9864,2025-07-17,robert_kim,a0:cf:c2:54:1b:be,macOS 14.5 Sonoma,Kimberly Martinez,kimberly.martinez@acmecorp.io,Human Resources
+DT-9486,,paul.miller,05:9e:60:67:10:7b,Windows 11 Pro 22H2,Christopher Young,christopher.young@acmecorp.com,
+VM-6582,,charles_sanchez,c8:b6:42:31:a9:d0,ChromeOS 120,Morgan Green,morgan.green@acmecorp.com,Human Resources
+MAC-8195,2026-04-10,ebaker,2f:76:6e:48:52:ae,Windows 10 Enterprise 21H2,Riley Hill,riley.hill@acmecorp.io,IT Operations
+LT-7655,2025-05-15,susan_flores,4e:fe:31:07:49:9e,Windows 11 Enterprise 23H2,William Chen,william.chen@acmecorp.com,QA
+SRV-8619,2025-10-25,robert_lopez,84:f2:83:e2:47:3f,Debian 12,,lisa.moore@acmecorp.com,IT Operations
+MAC-1613,2025-09-16,cflores,d3:e6:86:15:1d:7d,ChromeOS 118,,karen.kim@acmecorp.com,Product Management
+DT-6121,2026-01-05,sandra.nelson,ef:ee:37:2b:5c:37,Red Hat Enterprise Linux 9.3,Quinn King,quinn.king@acmecorp.io,Finance
+MAC-4893,2025-05-05,lmoore,,Debian 12,Patricia Brown,patricia.brown@acmecorp.io,Research
+SRV-9807,2025-10-26,donald.wilson,0b:d8:8a:81:5a:2a,macOS 13.6 Ventura,Kenneth Ramirez,kenneth.ramirez@acmecorp.io,Sales
+WS-1104,2025-12-18,pgarcia,98:54:65:b2:d6:f6,macOS 15.2 Sequoia,Mark Patel,mark.patel@acmecorp.com,Sales
+WS-9584,,joshua.gonzalez,4a:a5:a2:07:4d:ea,Debian 12,Kimberly Martinez,kimberly.martinez@acmecorp.io,Human Resources
+CB-3730,2025-09-11,casey_rodriguez,31:12:6f:60:d7:55,macOS 14.5 Sonoma,Sarah Robinson,sarah.robinson@acmecorp.com,Marketing
+LNX-2335,2025-10-25,,3f:ff:e9:d3:d2:b4,ChromeOS 118,Jessica Anderson,jessica.anderson@acmecorp.com,Finance
+LT-7622,2026-01-29,wwright,df:91:32:2c:35:2d,Red Hat Enterprise Linux 8.9,David Campbell,david.campbell@acmecorp.io,Product Management
+SRV-3267,2025-07-06,kjackson,e8:c3:3a:64:f0:3f,Fedora 40,Linda Muller,linda.muller@acmecorp.com,Compliance
+WS-1996,2025-03-25,charles_moore,d4:7b:02:d4:10:07,,Kenneth Davis,kenneth.davis@acmecorp.com,Customer Support
+SRV-6724,2025-07-11,jscott,c9:1a:db:41:c7:58,Ubuntu 22.04 LTS,Nancy Carter,nancy.carter@acmecorp.com,Design
+MAC-9595,2025-07-08,morgan_carter,51:a5:68:2f:2f:0d,Windows 10 Enterprise 21H2,,jessica.gonzalez@acmecorp.com,Design
+LT-6383,,sandra_green,5f:7a:71:98:63:7d,Red Hat Enterprise Linux 9.3,Riley Hill,riley.hill@acmecorp.io,IT Operations
+VM-6700,,riley.miller,3e:36:48:90:86:5c,Debian 12,Joshua Jones,joshua.jones@acmecorp.com,QA
+SRV-4262,,kenneth.jones,c0:a0:e6:52:5c:98,,William Mitchell,william.mitchell@acmecorp.io,Design
+MAC-7653,2025-08-25,joshua.wright,82:3e:62:0f:0b:4e,Ubuntu 20.04 LTS,Skyler White,skyler.white@acmecorp.io,Product Management
+LT-8102,2026-02-24,donald.gonzalez,96:ef:fd:df:cc:62,macOS 14.5 Sonoma,Karen Silva,karen.silva@acmecorp.com,Human Resources
+SRV-7625,2025-07-03,alex_wilson,e4:d8:8b:a3:37:c4,Ubuntu 20.04 LTS,Margaret Hall,margaret.hall@acmecorp.io,Human Resources
+LT-7311,2025-12-21,charles_hill,b4:cb:0f:3a:5c:a5,macOS 15.2 Sequoia,Susan Anderson,susan.anderson@acmecorp.com,Design
+VM-7790,2026-04-25,jrivera,a4:77:21:c5:91:6c,Windows 10 Pro 22H2,Kenneth Ramirez,kenneth.ramirez@acmecorp.io,Sales
+LNX-3153,2025-06-03,tramirez,65:64:19:fc:ff:17,Red Hat Enterprise Linux 8.9,Thomas Sanchez,thomas.sanchez@acmecorp.com,Data Science
+SRV-5173,2025-12-05,,02:ec:91:43:ce:12,ChromeOS 120,,timothy.brown@acmecorp.com,Human Resources
+SRV-5927,2025-11-26,tthompson,a0:fc:18:c9:98:e8,Windows 10 Pro 22H2,Amanda Ramirez,amanda.ramirez@acmecorp.com,Finance
+VM-6654,,christopher_tanaka,73:57:2d:61:bc:02,Windows 11 Pro 22H2,Kimberly Martinez,kimberly.martinez@acmecorp.io,Human Resources
+WS-6733,2025-05-12,tharris,46:eb:3d:40:a3:4b,Red Hat Enterprise Linux 8.9,Timothy Perez,timothy.perez@acmecorp.com,Marketing
+DT-9850,2025-12-07,george.walker,97:2a:b4:7c:69:27,Debian 12,,,Sales
+VM-5183,2025-11-06,emily_carter,a0:9f:e8:4e:36:42,Ubuntu 20.04 LTS,Harper Torres,harper.torres@acmecorp.io,IT Operations
+WS-2475,2025-12-08,carol_martin,4b:ec:36:38:7b:08,macOS 15.2 Sequoia,Quinn King,quinn.king@acmecorp.io,Finance
+WS-4073,2026-03-17,smartinez,aa:1b:e1:8b:bd:32,,Jennifer Yamamoto,jennifer.yamamoto@acmecorp.com,Finance
+WS-7484,2025-08-01,dorothy.ramirez,7f:38:70:3a:1b:12,macOS 14.3 Sonoma,,joseph.kim@acmecorp.com,Security
+WS-3870,2025-10-10,george_kim,69:57:68:b1:93:93,Windows 10 Pro 22H2,Morgan Wright,morgan.wright@acmecorp.io,Business Development
+DT-9813,2025-12-28,carol.jones,e9:48:06:f2:db:ab,,Avery Tanaka,avery.tanaka@acmecorp.io,Business Development
+CB-9193,2025-08-30,ashley.tanaka,17:08:94:74:55:4b,Windows 10 Pro 22H2,Jessica Anderson,jessica.anderson@acmecorp.com,Finance
+WS-4470,2025-08-23,ssmith,aa:f7:39:8a:0a:4b,macOS 14.3 Sonoma,Skyler Carter,skyler.carter@acmecorp.com,Legal
+CB-8520,2025-09-21,melissa.garcia,c1:37:8c:e6:59:87,Ubuntu 20.04 LTS,Thomas Davis,thomas.davis@acmecorp.com,Design
+MAC-6873,2025-07-07,lisa_singh,e8:b1:93:38:04:ff,Windows 10 Enterprise 21H2,Morgan Green,morgan.green@acmecorp.com,Human Resources
+LNX-2079,2025-08-23,taylor.jackson,6f:90:3f:1b:fa:9c,,Thomas Sanchez,thomas.sanchez@acmecorp.com,
+SRV-3616,2025-08-15,deborah.scott,8a:49:64:dd:29:94,Debian 12,Mary Lopez,mary.lopez@acmecorp.io,Executive
+LT-2011,2026-03-10,harper_martin,df:a5:47:66:80:45,macOS 14.5 Sonoma,Quinn King,quinn.king@acmecorp.io,Finance
+LT-9234,2025-03-25,margaret.miller,a0:b7:ef:b5:da:ee,Red Hat Enterprise Linux 8.9,Skyler Carter,skyler.carter@acmecorp.com,
+DT-8988,2025-06-19,alex_thomas,41:96:1b:c9:40:ce,Fedora 40,Joshua Taylor,joshua.taylor@acmecorp.com,Facilities
+DT-4788,2025-06-01,jmiller,a9:1f:3e:1b:68:49,Debian 12,Timothy Patel,timothy.patel@acmecorp.com,Executive
+WS-5415,2026-04-26,donna.hall,00:4e:3d:31:7e:68,Windows 11 Pro 23H2,Joshua Jones,joshua.jones@acmecorp.com,QA
+WS-5415,2026-01-25,morgan_yamamoto,e0:3f:dd:4a:0b:5e,macOS 14.3 Sonoma,Quinn King,quinn.king@acmecorp.io,Finance
+VM-6325,2026-03-09,ashley_white,c5:36:ed:d5:d9:4b,,James Campbell,james.campbell@acmecorp.io,
+SRV-9341,2025-05-28,jcosta,ef:ea:8d:04:51:b7,ChromeOS 120,Joshua Williams,joshua.williams@acmecorp.com,Executive
+WS-2192,2025-10-31,aperez,47:8e:9b:c9:22:f7,Debian 12,Joseph Kim,joseph.kim@acmecorp.com,Security
+LNX-6123,2026-02-22,enguyen,ce:22:17:0f:51:76,Windows 10 Pro 22H2,Susan Nelson,susan.nelson@acmecorp.io,Product Management
+WS-9751,2025-04-19,michael.berg,c4:d7:20:1f:80:3a,,Ashley Taylor,ashley.taylor@acmecorp.com,Marketing
+CB-8798,2025-11-16,mark.harris,66:64:81:fb:e0:92,macOS 15.2 Sequoia,Margaret Williams,margaret.williams@acmecorp.com,Marketing
+MAC-9148,2025-05-22,john.patel,b8:d0:24:ae:5e:fe,macOS 14.5 Sonoma,Margaret Williams,margaret.williams@acmecorp.com,Marketing
+MAC-7043,2026-03-26,kenneth.harris,41:98:33:3c:ff:76,ChromeOS 118,Riley Sanchez,riley.sanchez@acmecorp.com,Legal
+CB-6188,2025-10-28,rhernandez,7b:9f:cc:1d:38:f1,macOS 13.6 Ventura,Robert Harris,,Business Development
+CB-9120,2026-02-17,jcampbell,1f:78:fc:25:12:b1,Red Hat Enterprise Linux 8.9,Taylor Nelson,taylor.nelson@acmecorp.com,Customer Support
+WS-7397,2026-04-08,ashley.allen,dc:f4:9b:74:0a:1c,,Matthew Moore,matthew.moore@acmecorp.io,DevOps
+VM-1282,2025-07-21,mroberts,dc:da:46:3b:e0:3c,Ubuntu 20.04 LTS,Sandra Flores,sandra.flores@acmecorp.com,Marketing
+MAC-6890,2026-01-03,timothy_muller,07:7f:1d:27:1d:40,Ubuntu 24.04 LTS,,joshua.taylor@acmecorp.com,Facilities
+MAC-1280,2025-10-08,linda.nelson,69:fd:b6:70:e3:9a,ChromeOS 118,James Campbell,james.campbell@acmecorp.io,Research
+LNX-6143,2026-03-07,,f8:8f:28:68:46:76,ChromeOS 118,Skyler Thompson,skyler.thompson@acmecorp.com,Product Management
+MAC-1187,2025-06-01,ljohnson,8a:8e:c4:99:2b:1e,Red Hat Enterprise Linux 9.3,Timothy Brown,timothy.brown@acmecorp.com,Human Resources
+DT-9498,2025-05-27,pnelson,,Windows 11 Pro 23H2,Elizabeth Taylor,elizabeth.taylor@acmecorp.com,Product Management
+LT-8498,2025-07-01,mary_perez,de:da:1d:37:c6:93,ChromeOS 118,Sandra King,sandra.king@acmecorp.io,Design
+SRV-4700,2025-09-02,skyler.thomas,8f:8c:2b:7f:97:ac,Windows 11 Pro 22H2,Sandra Harris,sandra.harris@acmecorp.io,Design
+LNX-4694,2026-04-23,anelson,5b:e3:ec:08:e1:04,Ubuntu 20.04 LTS,Robert Muller,robert.muller@acmecorp.com,Design
+CB-8956,2025-06-21,robert.lewis,8d:84:fd:41:74:59,Windows 11 Pro 22H2,Matthew Miller,matthew.miller@acmecorp.io,DevOps
+WS-2465,2026-04-08,joseph_brown,83:08:b4:16:78:b3,ChromeOS 120,Robert Allen,robert.allen@acmecorp.com,Customer Support
+CB-9238,2025-05-16,mramirez,a7:b8:ab:d0:bf:f0,Ubuntu 24.04 LTS,Kimberly Hernandez,kimberly.hernandez@acmecorp.io,
+CB-2337,2026-03-06,taylor_lee,b0:6e:c1:10:4c:c3,Windows 11 Enterprise 23H2,Richard Kim,richard.kim@acmecorp.io,DevOps
+VM-3184,2025-04-19,george_davis,f1:e1:a2:89:63:96,Ubuntu 22.04 LTS,Skyler Chen,skyler.chen@acmecorp.io,Data Science
+CB-2821,2025-05-10,gmuller,b4:27:b9:f7:75:e5,macOS 14.3 Sonoma,Elizabeth Moore,elizabeth.moore@acmecorp.io,Business Development
+CB-7850,2025-05-19,dhill,ae:a0:3c:29:d1:d7,Windows 10 Enterprise 21H2,Kenneth Ramirez,kenneth.ramirez@acmecorp.io,Sales
+MAC-5526,2026-02-03,thomas_carter,f0:33:40:11:dc:0c,Windows 11 Enterprise 23H2,Mary Lopez,mary.lopez@acmecorp.io,Executive
+SRV-4262,2025-05-08,amanda.jackson,ac:37:17:25:b5:e5,Fedora 40,George Young,george.young@acmecorp.com,Design
+VM-4178,2025-04-02,jordan_silva,03:bd:e8:c2:a4:e0,macOS 13.6 Ventura,Karen Silva,karen.silva@acmecorp.com,Human Resources
+MAC-6892,2025-08-04,csilva,c4:a3:5b:49:15:6b,macOS 13.6 Ventura,Matthew Smith,matthew.smith@acmecorp.io,Customer Support
+LNX-2514,2025-08-23,ahernandez,84:36:76:8e:48:31,ChromeOS 120,Jennifer Yamamoto,,Finance
+DT-5193,2026-01-20,,0d:bd:68:90:da:e3,Fedora 40,Skyler Carter,skyler.carter@acmecorp.com,Legal
+CB-7697,2025-08-20,rrodriguez,3b:b5:28:71:26:a7,Ubuntu 22.04 LTS,Robert Allen,robert.allen@acmecorp.com,Customer Support
+VM-9743,2026-04-10,skyler_rivera,12:04:7d:46:c0:70,macOS 13.6 Ventura,Nancy Jackson,nancy.jackson@acmecorp.com,Facilities
+LT-5835,2026-03-15,casey_campbell,de:22:fb:6a:5b:13,macOS 13.6 Ventura,Matthew Moore,matthew.moore@acmecorp.io,DevOps
+WS-4388,2026-01-27,manderson,fa:c8:b6:f6:97:31,Ubuntu 24.04 LTS,Mark Patel,mark.patel@acmecorp.com,Sales
+WS-6780,2025-11-17,dhall,f7:fa:d2:78:0e:94,macOS 14.5 Sonoma,Joseph Kim,joseph.kim@acmecorp.com,Security
+CB-8956,2025-10-01,mramirez,1b:89:f8:70:ad:17,Red Hat Enterprise Linux 8.9,Sandra King,sandra.king@acmecorp.io,Design
+VM-4919,2025-06-19,david_hill,,Red Hat Enterprise Linux 9.3,Robert Williams,robert.williams@acmecorp.com,Data Science
+CB-2337,2026-03-06,taylor_lee,b0:6e:c1:10:4c:c3,Windows 11 Enterprise 23H2,Richard Kim,richard.kim@acmecorp.io,DevOps
+CB-6411,2025-08-24,,0c:75:7e:11:8b:3f,Red Hat Enterprise Linux 9.3,Kimberly Jackson,kimberly.jackson@acmecorp.io,Compliance
+WS-5009,2025-08-14,tcampbell,,ChromeOS 118,Matthew Miller,matthew.miller@acmecorp.io,DevOps
+LNX-7813,2025-11-21,margaret_allen,,macOS 14.5 Sonoma,Harper Torres,harper.torres@acmecorp.io,IT Operations
+VM-3273,2025-10-03,donald_jackson,7d:c3:08:fe:c9:be,Windows 10 Pro 22H2,Robert Rivera,robert.rivera@acmecorp.com,
+LT-8451,2025-07-15,karen.perez,2a:30:56:6a:fa:7f,Red Hat Enterprise Linux 9.3,Kevin Young,kevin.young@acmecorp.com,Design
+LNX-7861,2025-08-20,kmitchell,12:a4:d0:02:89:6b,Debian 12,Joseph Rodriguez,joseph.rodriguez@acmecorp.io,Marketing
+DT-1726,2025-07-19,george.garcia,27:c0:41:06:52:3e,Fedora 40,Nancy Jackson,nancy.jackson@acmecorp.com,Facilities
+WS-9518,2025-08-23,rscott,97:3c:de:96:8a:a5,Ubuntu 20.04 LTS,Joshua Jones,joshua.jones@acmecorp.com,QA
+DT-3293,2025-04-29,jtaylor,a9:45:54:f2:05:a2,Windows 10 Enterprise 21H2,Amanda Ramirez,amanda.ramirez@acmecorp.com,
+DT-7172,2025-07-28,michael_brown,50:22:b3:73:b0:07,macOS 13.6 Ventura,Michelle Young,michelle.young@acmecorp.io,Facilities
+MAC-1854,2025-10-05,kimberly_wright,27:4e:34:6e:8f:5b,Windows 10 Pro 22H2,Kimberly Hernandez,kimberly.hernandez@acmecorp.io,Research
+MAC-5632,2025-06-30,taylor_mitchell,f2:6b:56:01:76:6e,Windows 10 Enterprise 21H2,Skyler Chen,skyler.chen@acmecorp.io,
+LNX-3102,2025-09-16,dlee,3c:7b:c9:c1:c5:f2,ChromeOS 120,Mark Nguyen,mark.nguyen@acmecorp.io,Engineering
+CB-1256,2025-12-08,morgan_ramirez,80:3d:de:b2:5b:0c,Fedora 40,Joseph Baker,joseph.baker@acmecorp.io,Sales
+MAC-3068,2026-01-22,barbara_silva,64:e2:b8:63:02:9e,Ubuntu 20.04 LTS,Mary Lopez,mary.lopez@acmecorp.io,
+SRV-6070,2025-08-27,brivera,1d:0f:f1:e8:fb:58,ChromeOS 118,Joshua Williams,,
+DT-7172,2025-07-28,michael_brown,50:22:b3:73:b0:07,macOS 13.6 Ventura,Michelle Young,michelle.young@acmecorp.io,Facilities
+LT-4886,2025-05-01,ecampbell,ce:d5:1f:21:62:4b,Windows 11 Enterprise 23H2,Kevin Miller,,Design
+LNX-8056,2025-04-12,jmartin,3c:ae:ee:2c:ed:2d,Windows 11 Enterprise 23H2,Robert Perez,robert.perez@acmecorp.com,Compliance
+SRV-7291,2026-04-24,nancy.robinson,7e:9d:61:43:9e:1b,Ubuntu 24.04 LTS,Carol Mitchell,carol.mitchell@acmecorp.com,Compliance
+LNX-7624,2026-01-17,charles_taylor,2f:fa:b5:ba:b2:e6,macOS 15.2 Sequoia,,harper.torres@acmecorp.io,IT Operations
+SRV-6383,2025-09-19,tbaker,89:2e:6b:84:6f:ef,Windows 10 Pro 22H2,Elizabeth Taylor,elizabeth.taylor@acmecorp.com,Product Management
+CB-3252,2025-10-18,qwilliams,b7:04:51:d7:f3:ab,Windows 10 Pro 22H2,Deborah Silva,deborah.silva@acmecorp.com,Business Development
+SRV-9767,,sandra_nguyen,cc:f2:7c:81:bf:ac,Red Hat Enterprise Linux 9.3,Susan Rivera,susan.rivera@acmecorp.io,IT Operations
+LT-7484,2026-03-05,deborah_moore,0e:53:55:99:65:47,Ubuntu 22.04 LTS,Riley Williams,,Product Management
+LNX-4328,2025-09-07,sandra_smith,58:9a:9d:29:5e:78,Red Hat Enterprise Linux 8.9,Kevin Moore,kevin.moore@acmecorp.com,Business Development
+VM-7947,,michael_walker,6c:f1:c0:ed:7c:31,Ubuntu 22.04 LTS,Kimberly Hernandez,kimberly.hernandez@acmecorp.io,Research
+LT-6736,2025-09-24,pjones,0d:71:5b:78:bc:b9,Windows 11 Pro 23H2,John Singh,john.singh@acmecorp.io,Compliance
+MAC-1423,2026-04-07,mgarcia,5c:d9:4d:91:9f:c6,Debian 12,,william.white@acmecorp.io,IT Operations
+DT-8586,2026-03-06,jennifer_thompson,cf:06:52:a3:41:c4,Windows 11 Pro 23H2,Sandra Flores,sandra.flores@acmecorp.com,Marketing
+WS-1893,2025-04-15,jpatel,f2:ab:ba:39:5b:d9,Red Hat Enterprise Linux 9.3,Timothy Lopez,timothy.lopez@acmecorp.com,
+WS-7495,2026-01-18,dcampbell,ed:90:14:3e:fa:eb,Ubuntu 20.04 LTS,Nancy Jackson,nancy.jackson@acmecorp.com,Facilities
+LNX-8861,2025-11-30,mlewis,12:39:b6:12:ca:7f,ChromeOS 118,Skyler Carter,skyler.carter@acmecorp.com,Legal
+MAC-8827,2025-09-07,jessica_costa,ea:14:27:a7:be:13,Windows 10 Pro 22H2,Timothy Moore,timothy.moore@acmecorp.io,Finance
+SRV-8172,2025-10-06,,83:28:dd:3b:62:85,ChromeOS 120,Elizabeth Moore,elizabeth.moore@acmecorp.io,Business Development
+MAC-8206,2025-04-05,sarah_mitchell,8d:17:cc:5c:91:8b,,Skyler Chen,skyler.chen@acmecorp.io,Data Science
+SRV-3275,2025-06-08,joseph.anderson,71:20:93:eb:d7:a8,Debian 12,Alex Walker,,IT Operations
+MAC-1436,2025-04-14,paul.hall,82:ce:10:28:f9:b0,ChromeOS 120,Robert Allen,robert.allen@acmecorp.com,Customer Support
+LNX-5676,2025-07-04,dtorres,0b:91:fb:78:c0:43,Windows 10 Pro 22H2,Margaret Williams,margaret.williams@acmecorp.com,Marketing
+LT-4750,2025-04-02,melissa_sanchez,6f:d6:8e:a3:b9:36,Ubuntu 22.04 LTS,Joseph Kim,joseph.kim@acmecorp.com,Security
+VM-8822,2025-09-11,rlopez,ab:ed:58:32:c4:d6,Red Hat Enterprise Linux 8.9,Susan Rivera,,IT Operations
+VM-7547,2025-06-27,ajohnson,55:f1:2e:bd:0b:c7,macOS 14.5 Sonoma,Jessica Gonzalez,jessica.gonzalez@acmecorp.com,Design
+LNX-5022,2025-04-30,crodriguez,0f:69:ec:eb:7d:e3,macOS 15.2 Sequoia,Joseph Kim,joseph.kim@acmecorp.com,Security
+CB-5836,2026-02-07,george.jones,d0:f0:c5:24:d5:85,ChromeOS 118,Christopher Young,christopher.young@acmecorp.com,Finance
+DT-5347,2025-04-23,,14:ba:cc:e1:db:3f,macOS 13.6 Ventura,Margaret Williams,margaret.williams@acmecorp.com,Marketing
+WS-4906,2025-11-07,jchen,31:a8:25:ea:fb:7d,Ubuntu 22.04 LTS,Deborah Rodriguez,deborah.rodriguez@acmecorp.com,Procurement
+VM-1911,2026-04-11,eking,,Ubuntu 20.04 LTS,Matthew Smith,matthew.smith@acmecorp.io,Customer Support
+LNX-9890,2025-09-16,elizabeth_mitchell,95:c4:83:74:0e:6c,Windows 10 Enterprise 21H2,Morgan Green,morgan.green@acmecorp.com,Human Resources
+MAC-4216,2025-06-17,daniel.adams,a0:bf:c1:f8:56:f6,Red Hat Enterprise Linux 9.3,,sarah.robinson@acmecorp.com,Marketing
+DT-2229,2025-06-22,alex_davis,ff:eb:06:74:67:ba,Red Hat Enterprise Linux 9.3,Margaret Berg,margaret.berg@acmecorp.io,DevOps
+VM-9609,2025-07-28,tbrown,7e:7d:83:5d:7d:74,Fedora 40,Michelle Wright,michelle.wright@acmecorp.com,Marketing
+VM-8349,2026-03-28,dking,74:7c:f4:ed:32:1a,Windows 11 Enterprise 23H2,Elizabeth Moore,elizabeth.moore@acmecorp.io,Business Development
+SRV-5706,2025-06-27,andrew_smith,39:e2:63:e9:00:80,macOS 13.6 Ventura,Skyler Carter,skyler.carter@acmecorp.com,Legal
+DT-3695,2025-07-31,sarah_baker,e1:39:5d:f9:03:a3,ChromeOS 120,Joshua Williams,joshua.williams@acmecorp.com,Executive
+MAC-3370,2025-09-15,carol.wright,37:76:6d:9d:9c:a3,Debian 12,Timothy Lopez,timothy.lopez@acmecorp.com,Data Science
+CB-2612,2026-01-21,alex.hernandez,50:a6:f2:d5:89:75,Debian 12,Kenneth Hernandez,kenneth.hernandez@acmecorp.com,Legal
+DT-3852,2025-04-13,karen_ramirez,d5:02:ce:1c:d1:b5,Windows 10 Enterprise 21H2,Karen Silva,karen.silva@acmecorp.com,
+DT-4289,2025-12-19,njohnson,c3:a6:66:6e:e1:8c,macOS 14.3 Sonoma,Elizabeth Taylor,elizabeth.taylor@acmecorp.com,Product Management
+LNX-5892,2025-10-12,hrivera,c0:1e:33:1c:af:8d,Fedora 40,Richard Rivera,richard.rivera@acmecorp.io,Product Management
+CB-4585,2025-04-19,elizabeth.tanaka,66:2d:e0:7d:a7:85,Ubuntu 24.04 LTS,Deborah Silva,deborah.silva@acmecorp.com,Business Development
+SRV-6781,2025-11-20,nberg,6d:5e:a4:ef:74:eb,macOS 14.5 Sonoma,Skyler Thompson,skyler.thompson@acmecorp.com,Product Management
+WS-2531,2025-06-05,bpatel,1e:bf:08:df:10:a7,Debian 12,Carol Mitchell,carol.mitchell@acmecorp.com,Compliance
+SRV-4972,2025-03-26,william_patel,2c:ef:61:25:dc:8d,Windows 10 Enterprise 21H2,Joshua Taylor,joshua.taylor@acmecorp.com,Facilities
+VM-8373,2025-04-16,margaret.muller,96:03:c7:09:04:73,Windows 10 Enterprise 21H2,Mark Patel,mark.patel@acmecorp.com,Sales
+WS-8916,2026-01-17,asilva,4e:60:4b:69:9d:5c,ChromeOS 118,David Campbell,david.campbell@acmecorp.io,Product Management
+CB-9976,2025-11-19,kevin.wilson,d9:8a:77:6f:b5:0d,Fedora 40,Lisa Moore,lisa.moore@acmecorp.com,
+VM-2438,2025-10-17,,65:69:c2:3f:2f:59,ChromeOS 120,Avery Tanaka,avery.tanaka@acmecorp.io,Business Development
+LT-7329,2025-11-18,susan_garcia,82:39:e9:08:03:c2,Red Hat Enterprise Linux 9.3,Patricia Brown,patricia.brown@acmecorp.io,Research
+VM-3434,2025-05-31,brian_garcia,c7:f1:08:8c:a5:17,macOS 14.3 Sonoma,Lisa Moore,,IT Operations
+VM-4944,2026-03-29,susan_tanaka,be:d4:50:d6:58:59,Windows 10 Enterprise 21H2,Michael Miller,michael.miller@acmecorp.io,DevOps
+VM-4150,2026-04-14,karen_sanchez,87:a4:0e:0d:a9:0e,Windows 11 Pro 22H2,Robert Williams,robert.williams@acmecorp.com,Data Science
+VM-8349,2026-03-28,dking,74:7c:f4:ed:32:1a,Windows 11 Enterprise 23H2,Elizabeth Moore,elizabeth.moore@acmecorp.io,Business Development
+LNX-9406,2025-12-19,kwright,31:f4:fc:64:40:70,Windows 10 Enterprise 21H2,Michael Miller,michael.miller@acmecorp.io,DevOps
+LT-6120,2025-12-23,barbara_campbell,ec:88:43:a7:d8:bf,Windows 11 Pro 22H2,Taylor Nelson,taylor.nelson@acmecorp.com,Customer Support
+LNX-2562,,morgan.chen,a5:05:f6:f7:b0:60,Red Hat Enterprise Linux 9.3,Betty Moore,betty.moore@acmecorp.com,IT Operations
+DT-2225,2025-05-29,sperez,5f:82:ae:f9:e9:31,Ubuntu 22.04 LTS,Jennifer Yamamoto,jennifer.yamamoto@acmecorp.com,Finance
+VM-5771,2026-02-24,sandra.singh,97:40:b1:9d:e7:df,Windows 11 Enterprise 23H2,Margaret Williams,margaret.williams@acmecorp.com,Marketing
+SRV-7825,2026-01-20,carol.anderson,b5:4d:18:b9:75:55,Windows 10 Pro 22H2,Taylor Nelson,taylor.nelson@acmecorp.com,Customer Support
+WS-8622,2026-02-11,donna.ramirez,cd:97:c7:d7:f3:ef,Ubuntu 24.04 LTS,,riley.jones@acmecorp.io,DevOps
+CB-9056,2025-06-29,pcarter,f6:52:7c:c8:51:d6,macOS 14.5 Sonoma,Mary Nelson,mary.nelson@acmecorp.com,QA
+LT-8673,2026-02-25,emily.baker,48:8d:a7:05:3c:9f,Debian 12,William White,william.white@acmecorp.io,IT Operations
+LT-1742,2026-03-24,timothy_costa,8b:14:c3:82:39:ee,macOS 15.2 Sequoia,Harper Yamamoto,harper.yamamoto@acmecorp.com,Sales
+CB-9117,2026-03-15,jhill,fd:dd:d7:1d:35:8f,macOS 13.6 Ventura,Margaret Berg,margaret.berg@acmecorp.io,DevOps
+DT-1510,2026-03-18,,f8:7c:fd:71:de:88,Debian 12,Robert Harris,robert.harris@acmecorp.io,Business Development
+CB-9785,2026-04-08,emily_singh,30:3c:7a:b8:d7:c9,Windows 11 Pro 22H2,Mary Nelson,mary.nelson@acmecorp.com,QA
+VM-8404,,taylor_green,0d:6e:5c:0c:a8:32,Red Hat Enterprise Linux 8.9,Sarah Robinson,sarah.robinson@acmecorp.com,Marketing
+MAC-9047,2025-10-31,jmoore,a6:ea:86:52:6b:a4,Ubuntu 20.04 LTS,John Singh,john.singh@acmecorp.io,Compliance
+LT-2070,2025-04-16,jlee,2e:cf:a0:fe:5f:c3,Debian 12,George Young,george.young@acmecorp.com,Design
+WS-9464,2026-03-03,karen_costa,97:5b:cb:26:65:2f,Red Hat Enterprise Linux 9.3,Joseph Baker,joseph.baker@acmecorp.io,Sales
+LNX-7592,2026-03-07,mkim,2a:a5:73:e2:14:7d,macOS 13.6 Ventura,,william.white@acmecorp.io,IT Operations
+LT-2479,2025-06-02,esmith,0a:f7:e0:d4:62:d3,ChromeOS 120,Mary Lopez,mary.lopez@acmecorp.io,Executive
+CB-4249,2025-10-25,tramirez,78:a3:b6:27:44:a4,macOS 14.3 Sonoma,Elizabeth Moore,elizabeth.moore@acmecorp.io,Business Development
+VM-4150,2026-04-14,karen_sanchez,87:a4:0e:0d:a9:0e,Windows 11 Pro 22H2,Robert Williams,robert.williams@acmecorp.com,Data Science
+MAC-5050,2025-11-03,amanda.martinez,21:8d:81:0e:fb:dc,Windows 10 Enterprise 21H2,Riley Sanchez,riley.sanchez@acmecorp.com,Legal
+DT-1084,2025-12-31,aallen,a1:03:1b:b7:3d:24,ChromeOS 120,Sandra Lee,sandra.lee@acmecorp.com,Engineering
+WS-1372,2026-01-28,madams,a9:2d:30:ce:c6:d0,Debian 12,Kenneth Ramirez,kenneth.ramirez@acmecorp.io,Sales
+LT-5820,2025-12-21,btaylor,b3:29:ad:e7:30:83,,Nancy Jackson,nancy.jackson@acmecorp.com,Facilities
+SRV-4538,,jsmith,0e:bf:23:58:60:ff,macOS 14.5 Sonoma,Joseph Baker,joseph.baker@acmecorp.io,Sales
+MAC-5837,2025-09-16,avery.roberts,e3:0f:13:3d:9f:95,macOS 15.2 Sequoia,Kimberly Hernandez,kimberly.hernandez@acmecorp.io,Research
+CB-3531,2025-11-08,skyler_nelson,e5:3b:21:ad:7e:bb,Debian 12,Kenneth Hernandez,kenneth.hernandez@acmecorp.com,Legal
+LNX-6692,2025-05-27,morgan.nguyen,2e:a4:c9:66:90:a4,macOS 14.5 Sonoma,Karen Kim,karen.kim@acmecorp.com,Product Management
+VM-4150,2026-04-14,karen_sanchez,87:a4:0e:0d:a9:0e,Windows 11 Pro 22H2,Robert Williams,robert.williams@acmecorp.com,Data Science
+LNX-9167,2025-07-28,,de:5b:bd:16:6d:32,macOS 15.2 Sequoia,Skyler Wright,skyler.wright@acmecorp.com,Data Science
+SRV-6325,2025-06-20,,69:3b:94:02:7b:a9,Red Hat Enterprise Linux 9.3,Elizabeth Taylor,elizabeth.taylor@acmecorp.com,Product Management
+MAC-5264,2025-06-15,asilva,9e:68:8b:d1:05:d4,Red Hat Enterprise Linux 9.3,Kevin Moore,kevin.moore@acmecorp.com,Business Development
+VM-8550,,jhall,72:24:3a:3b:51:fa,ChromeOS 118,Emily Mitchell,emily.mitchell@acmecorp.com,Security
+VM-1257,2025-12-05,charles_yamamoto,3d:ca:67:2c:fe:66,Windows 11 Pro 22H2,Riley Jones,riley.jones@acmecorp.io,DevOps
+SRV-7723,2025-05-09,jessica_ramirez,49:e2:15:60:6b:a2,,,betty.moore@acmecorp.com,IT Operations
+CB-2768,2026-01-17,psanchez,95:20:73:5e:63:ab,Fedora 40,,joseph.kim@acmecorp.com,Security
+LNX-5703,2026-02-15,christopher.brown,d1:08:56:a4:bd:13,Windows 10 Pro 22H2,Charles Ramirez,,
+SRV-4555,2026-02-27,timothy.green,25:0a:f3:c5:90:c6,macOS 14.3 Sonoma,Skyler Wright,skyler.wright@acmecorp.com,Data Science
+LT-5279,2026-02-10,avery.white,59:c6:83:52:bc:0a,Ubuntu 24.04 LTS,David Campbell,david.campbell@acmecorp.io,Product Management
+VM-8285,2026-02-24,dwilson,d5:eb:e7:e3:c6:ed,Ubuntu 22.04 LTS,Joseph Rodriguez,joseph.rodriguez@acmecorp.io,Marketing
+LNX-8967,2026-01-20,george_nelson,ed:d1:bf:9d:6d:c9,Windows 10 Pro 22H2,Morgan Wright,morgan.wright@acmecorp.io,Business Development
+LNX-9312,2026-04-03,lisa.scott,dd:5c:e2:0c:69:c5,macOS 15.2 Sequoia,Taylor Patel,taylor.patel@acmecorp.com,Executive
+SRV-7779,2026-01-18,christopher.robinson,42:f9:a1:12:31:21,Windows 11 Pro 23H2,Quinn King,quinn.king@acmecorp.io,Finance
+MAC-7951,2026-01-16,susan.martin,a1:e4:f3:ad:59:94,ChromeOS 118,Riley Jones,riley.jones@acmecorp.io,DevOps
+LT-4637,2026-02-07,kenneth_walker,7f:3a:4b:e3:31:14,Red Hat Enterprise Linux 9.3,Richard Kim,richard.kim@acmecorp.io,DevOps
+LNX-2391,2025-09-16,barbara.lewis,b0:ad:2b:bd:23:5a,Ubuntu 24.04 LTS,John Singh,john.singh@acmecorp.io,Compliance
+DT-6096,2025-06-09,amanda.chen,fd:08:d5:56:ba:81,macOS 13.6 Ventura,Thomas Sanchez,thomas.sanchez@acmecorp.com,
+WS-2375,2025-12-28,tlewis,8b:ea:29:aa:10:42,Windows 11 Pro 23H2,Joseph Baker,,Sales
+LT-8682,2025-05-09,bharris,d9:d0:af:43:b1:85,Debian 12,Riley Hill,riley.hill@acmecorp.io,IT Operations
+MAC-5050,2025-11-03,amanda.martinez,21:8d:81:0e:fb:dc,Windows 10 Enterprise 21H2,Riley Sanchez,riley.sanchez@acmecorp.com,Legal
+SRV-7475,2026-03-24,ktanaka,a9:36:3e:1c:47:66,Windows 11 Enterprise 23H2,Taylor Patel,taylor.patel@acmecorp.com,Executive
+VM-3977,2026-04-04,matthew_lee,f3:65:fd:5f:f0:93,Windows 11 Pro 22H2,Sandra Flores,sandra.flores@acmecorp.com,Marketing
+LNX-1452,2025-07-26,richard.hall,26:60:5f:a4:74:53,Ubuntu 24.04 LTS,Sandra King,sandra.king@acmecorp.io,Design
+VM-2647,2025-12-27,michelle_muller,52:21:1f:20:fc:b0,Windows 11 Pro 22H2,Kimberly Martinez,kimberly.martinez@acmecorp.io,Human Resources
+LNX-6053,2025-04-13,cnguyen,21:86:a3:e6:b7:f5,Ubuntu 24.04 LTS,Morgan Wright,morgan.wright@acmecorp.io,Business Development
+WS-3245,2025-05-11,smuller,ce:ed:ed:e7:4e:48,Red Hat Enterprise Linux 9.3,Richard Jackson,,Sales
+VM-7078,2025-10-07,margaret_chen,4d:5e:6f:30:08:c8,macOS 13.6 Ventura,Taylor Patel,,Executive
+VM-8172,2026-01-03,jcampbell,51:f9:1e:b4:36:22,Debian 12,Avery Tanaka,avery.tanaka@acmecorp.io,Business Development
+DT-7717,2026-04-23,khernandez,db:3e:42:90:ae:bf,Windows 10 Enterprise 21H2,Melissa Scott,melissa.scott@acmecorp.io,Compliance
+MAC-2647,2025-11-13,htanaka,f3:8f:ae:a9:63:41,macOS 14.3 Sonoma,Kimberly Anderson,kimberly.anderson@acmecorp.com,Engineering
+SRV-7658,2026-04-20,amiller,a4:29:fb:ec:88:22,macOS 14.5 Sonoma,Matthew Smith,matthew.smith@acmecorp.io,Customer Support
+VM-6661,2026-01-05,christopher_thompson,4a:8b:a3:f8:a0:66,macOS 14.5 Sonoma,Timothy Patel,timothy.patel@acmecorp.com,Executive
+LT-9609,2025-08-04,cthomas,05:98:85:68:49:97,,Thomas Davis,thomas.davis@acmecorp.com,Design
+LNX-7592,2026-03-07,mkim,2a:a5:73:e2:14:7d,macOS 13.6 Ventura,,william.white@acmecorp.io,IT Operations
+MAC-2320,2025-08-28,christopher_singh,0d:de:a5:ca:5b:a7,Windows 11 Pro 22H2,Taylor Patel,taylor.patel@acmecorp.com,Executive
+DT-2876,2025-04-27,ashley.jones,34:53:78:2f:b8:b6,Red Hat Enterprise Linux 8.9,Mark Rodriguez,mark.rodriguez@acmecorp.io,Legal
+DT-8167,2025-10-09,kimberly.kim,e5:51:3b:85:74:7a,ChromeOS 118,,kimberly.anderson@acmecorp.com,Engineering
+CB-3950,2025-12-31,riley_rodriguez,c6:ca:09:94:fc:0c,Red Hat Enterprise Linux 8.9,Richard Rivera,,Product Management
+SRV-5106,2025-11-02,emuller,54:cb:6c:4d:03:90,Ubuntu 20.04 LTS,Margaret Hall,margaret.hall@acmecorp.io,Human Resources
+VM-8632,2025-12-17,mjackson,,ChromeOS 120,Christopher Young,christopher.young@acmecorp.com,Finance
+CB-2622,2026-01-14,andrew_mitchell,6d:9b:b8:ed:1b:75,macOS 13.6 Ventura,Kimberly Jackson,,
+DT-2412,2025-08-17,mcampbell,c8:54:fb:f5:92:7f,Windows 10 Pro 22H2,Melissa Martinez,melissa.martinez@acmecorp.com,Legal
+SRV-3352,2025-11-25,george.torres,bc:6e:61:d8:be:26,Windows 11 Pro 23H2,Timothy Moore,,Finance
+LT-8692,2026-01-15,kenneth_mitchell,f3:59:07:39:2c:78,ChromeOS 118,David Campbell,,Product Management
+MAC-2996,2026-03-27,matthew.johnson,ee:d3:59:06:16:20,macOS 13.6 Ventura,Paul Wilson,paul.wilson@acmecorp.io,Human Resources
+DT-8179,2026-01-23,mark.patel,16:de:fa:76:18:92,Ubuntu 20.04 LTS,Thomas Sanchez,thomas.sanchez@acmecorp.com,Data Science
+DT-9129,2025-07-27,mgreen,cd:be:ef:b1:95:4b,Debian 12,Kimberly Hernandez,kimberly.hernandez@acmecorp.io,Research
+CB-7678,2025-11-10,mrobinson,54:15:af:4a:ae:51,Windows 10 Enterprise 21H2,Robert Harris,robert.harris@acmecorp.io,Business Development
+WS-8314,2026-03-03,paul_williams,02:82:54:74:ab:fa,Ubuntu 20.04 LTS,Kimberly Martinez,kimberly.martinez@acmecorp.io,Human Resources
+SRV-2845,2025-10-03,michael_anderson,4f:60:00:37:fd:49,Ubuntu 24.04 LTS,Skyler Chen,skyler.chen@acmecorp.io,Data Science
+CB-9592,2026-01-22,,,macOS 15.2 Sequoia,Paul Davis,paul.davis@acmecorp.io,Marketing
+VM-5871,2025-10-28,james_hall,c6:bf:6a:9b:db:f4,Windows 11 Pro 22H2,Jennifer Yamamoto,jennifer.yamamoto@acmecorp.com,Finance
+LNX-8033,2025-10-15,dmiller,b3:fb:0d:c2:13:f9,Windows 11 Enterprise 23H2,Robert Harris,robert.harris@acmecorp.io,Business Development
+VM-8344,2026-03-12,melissa.perez,f0:11:a5:9e:e7:6e,Windows 10 Pro 22H2,,morgan.wright@acmecorp.io,Business Development
+LT-8369,2026-03-25,sandra_moore,18:81:3c:fb:59:e7,macOS 15.2 Sequoia,,riley.jones@acmecorp.io,DevOps
+LNX-9903,2025-08-26,james_harris,5a:c0:16:9a:5d:72,Debian 12,Quinn Thompson,quinn.thompson@acmecorp.com,Product Management
+CB-5902,2026-02-21,joshua.torres,bb:dc:0a:bc:36:d6,macOS 13.6 Ventura,Paul Davis,paul.davis@acmecorp.io,Marketing
+SRV-6456,2025-10-28,steven.costa,46:3d:0c:52:2c:5f,Fedora 40,Mary Lopez,mary.lopez@acmecorp.io,Executive
+DT-6096,2025-06-09,amanda.chen,fd:08:d5:56:ba:81,macOS 13.6 Ventura,Thomas Sanchez,thomas.sanchez@acmecorp.com,
+LT-7453,2025-08-27,rnelson,6d:32:58:c6:24:4a,ChromeOS 120,Nancy Carter,nancy.carter@acmecorp.com,Design
+LNX-1919,2025-12-24,anthony_singh,73:86:d0:1e:dd:15,Red Hat Enterprise Linux 9.3,,timothy.perez@acmecorp.com,Marketing
+CB-6140,2026-01-04,david_walker,d0:50:7b:93:fe:26,Windows 11 Pro 23H2,Patricia Brown,patricia.brown@acmecorp.io,Research
+SRV-9625,2025-10-22,sarah_robinson,ae:9b:a7:9d:f0:f9,ChromeOS 118,Ashley Taylor,ashley.taylor@acmecorp.com,Marketing
+WS-2641,2025-05-10,lisa_wright,20:80:89:8a:93:74,Ubuntu 22.04 LTS,Michael Miller,michael.miller@acmecorp.io,DevOps
+VM-2633,2025-05-18,thill,60:47:97:61:b9:a4,Fedora 40,Kimberly Martinez,kimberly.martinez@acmecorp.io,Human Resources
+VM-3793,2025-06-27,morgan.perez,fe:bf:7d:c8:f7:8a,Fedora 40,Linda Muller,linda.muller@acmecorp.com,Compliance
+CB-1693,2025-10-10,,82:fd:e8:8d:d7:65,Red Hat Enterprise Linux 8.9,Riley Hill,riley.hill@acmecorp.io,IT Operations
+SRV-5106,2025-11-02,emuller,54:cb:6c:4d:03:90,Ubuntu 20.04 LTS,Margaret Hall,margaret.hall@acmecorp.io,Human Resources
+CB-7116,2025-12-05,joseph_anderson,88:b5:79:4d:0b:a2,macOS 15.2 Sequoia,Steven Garcia,steven.garcia@acmecorp.com,Marketing
+LT-9693,2025-04-15,spatel,7e:d0:71:7b:eb:54,macOS 14.3 Sonoma,Sandra Harris,,Design
+SRV-2988,2025-10-14,joseph.miller,e3:e2:4c:c4:c2:0b,macOS 13.6 Ventura,Melissa Martinez,melissa.martinez@acmecorp.com,Legal
+DT-2402,2025-08-17,msingh,be:49:27:c1:56:ce,Ubuntu 22.04 LTS,Skyler White,skyler.white@acmecorp.io,Product Management
+LT-4522,2025-09-01,carol_silva,21:e7:0b:c7:b0:b8,Debian 12,Riley Hill,riley.hill@acmecorp.io,IT Operations
+LNX-3541,2025-10-24,thomas.walker,64:12:c3:ba:18:75,macOS 15.2 Sequoia,Patricia Thomas,patricia.thomas@acmecorp.com,Marketing
+DT-5952,2026-02-12,cramirez,5f:75:d1:9f:55:22,Windows 11 Enterprise 23H2,Riley Jones,riley.jones@acmecorp.io,DevOps
+LNX-6555,2026-01-29,donald.ramirez,64:27:22:33:89:5b,Fedora 40,Melissa Martinez,melissa.martinez@acmecorp.com,Legal
+CB-2293,2026-04-25,wroberts,0a:1d:c9:45:55:18,Windows 10 Enterprise 21H2,Betty Moore,betty.moore@acmecorp.com,IT Operations
+VM-8616,2026-01-30,amanda.thomas,15:22:c1:45:00:93,Debian 12,Alex Walker,alex.walker@acmecorp.io,IT Operations
+VM-9433,2025-06-02,daniel_chen,cf:80:d0:55:ff:40,macOS 14.5 Sonoma,Mark Patel,mark.patel@acmecorp.com,Sales
+LNX-4950,2025-10-19,mlee,08:6e:de:4b:e6:47,Ubuntu 24.04 LTS,Riley Williams,riley.williams@acmecorp.io,Product Management
+VM-8109,2025-09-03,nancy.muller,d4:1a:7d:4a:33:97,Ubuntu 20.04 LTS,Robert Harris,robert.harris@acmecorp.io,Business Development
+MAC-3039,2025-08-10,jsilva,a9:63:9e:54:05:33,ChromeOS 118,Emily Mitchell,,Security
+VM-5582,2025-11-09,sandra_thompson,bc:1a:3f:e0:f9:dd,Windows 11 Pro 22H2,Margaret Williams,margaret.williams@acmecorp.com,Marketing
+SRV-4457,2025-10-18,amanda_lewis,88:49:48:64:2f:c4,macOS 14.3 Sonoma,,kenneth.hernandez@acmecorp.com,Legal
+SRV-5177,2026-02-11,andrew.taylor,,Windows 11 Pro 22H2,Matthew Smith,matthew.smith@acmecorp.io,Customer Support
+LNX-9437,2025-08-20,krobinson,be:f0:84:a9:a7:4f,ChromeOS 120,Joseph Baker,joseph.baker@acmecorp.io,Sales
+VM-8736,,lallen,cf:1a:99:83:36:4b,macOS 14.3 Sonoma,John Singh,john.singh@acmecorp.io,Compliance
+MAC-9955,2025-10-26,betty_clark,29:7c:53:f6:21:a0,Windows 11 Pro 22H2,Skyler Thompson,skyler.thompson@acmecorp.com,Product Management
+VM-2193,2025-10-22,jyoung,ca:6d:cf:dc:78:92,macOS 15.2 Sequoia,Margaret Williams,margaret.williams@acmecorp.com,Marketing
+VM-1546,2025-04-17,,fc:2f:4d:1a:01:f1,Windows 10 Enterprise 21H2,Paul Davis,paul.davis@acmecorp.io,Marketing
+SRV-2858,2025-07-11,wberg,13:2a:14:00:62:57,Debian 12,Skyler Thompson,skyler.thompson@acmecorp.com,Product Management
+DT-1400,2026-02-18,jyamamoto,31:fe:72:91:10:c9,macOS 15.2 Sequoia,John Martin,john.martin@acmecorp.io,Sales
+WS-6438,2025-10-06,sthomas,6b:7b:ec:4c:4f:12,Windows 10 Pro 22H2,James Campbell,james.campbell@acmecorp.io,Research
+CB-5558,2025-05-12,jrivera,3e:9a:6b:f2:11:ba,macOS 14.5 Sonoma,Charles Ramirez,,Facilities
+MAC-3330,2025-08-18,betty_chen,e6:44:a7:d8:a1:5e,,Skyler Wright,skyler.wright@acmecorp.com,Data Science
+SRV-4711,2026-02-17,jyoung,5c:d5:13:04:b8:af,Ubuntu 20.04 LTS,Christopher Young,christopher.young@acmecorp.com,Finance
+SRV-2684,2025-11-10,casey_mitchell,c8:64:de:14:e8:94,Fedora 40,,michelle.young@acmecorp.io,Facilities
+VM-6301,2025-09-28,harper_muller,a1:72:e6:87:99:13,macOS 13.6 Ventura,William Mitchell,,Design
+LT-9317,2025-10-08,,26:8c:d5:08:9c:1a,macOS 14.5 Sonoma,Kimberly Martinez,kimberly.martinez@acmecorp.io,Human Resources
+MAC-7167,2025-07-16,barbara_wright,db:28:a8:7d:f5:0a,macOS 13.6 Ventura,Mary Nelson,mary.nelson@acmecorp.com,QA
+DT-3658,2026-02-05,tsilva,23:27:4f:3e:01:7a,macOS 13.6 Ventura,Robert Rivera,robert.rivera@acmecorp.com,Product Management
+CB-9239,2025-07-30,linda_walker,2a:b6:2f:b4:5a:c6,ChromeOS 118,Ashley Taylor,ashley.taylor@acmecorp.com,Marketing
+VM-5150,2026-03-28,lisa_hernandez,63:f5:b3:0f:ae:c7,Red Hat Enterprise Linux 8.9,William Mitchell,william.mitchell@acmecorp.io,Design
+SRV-4711,2026-02-17,jyoung,5c:d5:13:04:b8:af,Ubuntu 20.04 LTS,Christopher Young,christopher.young@acmecorp.com,Finance
+VM-9502,2025-11-07,msmith,2b:44:31:3b:45:f2,ChromeOS 118,Riley Jones,riley.jones@acmecorp.io,DevOps
+DT-1149,2025-12-25,jramirez,,Ubuntu 24.04 LTS,John Martin,john.martin@acmecorp.io,Sales
+LNX-1298,2025-10-01,dorothy.white,99:d0:0b:0d:91:a7,Windows 11 Enterprise 23H2,Kenneth Hernandez,kenneth.hernandez@acmecorp.com,Legal
+WS-8144,2025-12-15,christopher.muller,6c:28:76:19:8d:9f,ChromeOS 118,Deborah Rodriguez,deborah.rodriguez@acmecorp.com,Procurement
+VM-2193,2025-10-22,jyoung,ca:6d:cf:dc:78:92,macOS 15.2 Sequoia,Margaret Williams,margaret.williams@acmecorp.com,Marketing
+SRV-5451,2025-10-27,michael.taylor,7e:29:ab:56:5e:35,Windows 11 Pro 23H2,Richard Rivera,richard.rivera@acmecorp.io,Product Management
+LT-3053,2025-08-12,anthony_smith,8b:60:fc:79:1e:dc,Red Hat Enterprise Linux 9.3,Kimberly Martinez,kimberly.martinez@acmecorp.io,Human Resources
+DT-8205,2025-07-07,jessica.flores,82:fe:00:3a:cf:61,Windows 10 Enterprise 21H2,Richard Jackson,richard.jackson@acmecorp.com,Sales
+MAC-7689,2026-04-09,jessica.mitchell,ca:44:6f:8d:39:01,Windows 10 Pro 22H2,Alex Baker,,Business Development
+VM-5350,2025-06-02,rwhite,c1:8c:e3:67:4a:69,macOS 14.5 Sonoma,Kevin Moore,kevin.moore@acmecorp.com,Business Development
+MAC-7689,2026-04-09,jessica.mitchell,ca:44:6f:8d:39:01,Windows 10 Pro 22H2,Alex Baker,,Business Development
+LNX-4588,2025-09-09,manderson,8d:f4:c7:8a:52:f5,Windows 10 Enterprise 21H2,,mark.patel@acmecorp.com,Sales
+WS-7761,2026-02-14,george_white,32:8b:9e:ce:0a:20,Windows 10 Pro 22H2,Anthony Young,anthony.young@acmecorp.io,IT Operations
+LT-2578,2025-06-19,skyler.king,01:4c:0a:a7:d6:ae,,Thomas Sanchez,thomas.sanchez@acmecorp.com,Data Science
+DT-1841,2025-12-11,kenneth_sanchez,b6:31:c2:f1:64:7d,Ubuntu 22.04 LTS,Robert Harris,robert.harris@acmecorp.io,Business Development
+VM-5771,2026-04-21,michael.torres,16:68:ef:d3:25:34,ChromeOS 118,Robert Berg,robert.berg@acmecorp.com,Security
+WS-4570,,,3d:8f:e6:6b:2f:ae,Windows 10 Pro 22H2,Paul Davis,paul.davis@acmecorp.io,Marketing
+WS-9443,2025-08-29,paul_hernandez,03:fa:6e:d2:a9:33,macOS 14.3 Sonoma,Carol Green,carol.green@acmecorp.io,Research
+DT-3526,2025-07-19,mary.mitchell,0a:8c:62:58:50:77,macOS 15.2 Sequoia,George Young,george.young@acmecorp.com,Design
+DT-4509,2025-06-17,linda_campbell,99:dd:4e:20:51:f2,macOS 15.2 Sequoia,Susan Nelson,susan.nelson@acmecorp.io,Product Management
+VM-4052,2026-02-08,elizabeth.clark,55:88:a8:e7:50:6e,Red Hat Enterprise Linux 8.9,Kimberly Jackson,kimberly.jackson@acmecorp.io,Compliance
+LNX-6253,2025-04-19,morgan.johnson,c0:ee:2e:3b:40:1b,ChromeOS 118,Patricia Brown,patricia.brown@acmecorp.io,Research
+MAC-6761,2026-02-19,,76:40:7b:19:25:7b,Windows 11 Enterprise 23H2,Margaret Hall,margaret.hall@acmecorp.io,Human Resources
+MAC-6262,2026-04-07,casey.singh,70:2d:4b:e2:24:d8,ChromeOS 118,William White,william.white@acmecorp.io,IT Operations
+SRV-2976,2026-04-13,deborah_johnson,0f:2a:a5:54:29:2a,Debian 12,Kevin Miller,kevin.miller@acmecorp.io,Design
+LNX-5566,2025-06-11,joshua_johnson,b4:a0:c2:3a:94:95,Windows 11 Enterprise 23H2,Kimberly Hernandez,kimberly.hernandez@acmecorp.io,Research
+MAC-4088,2025-04-01,bkim,15:a0:c2:f0:14:de,Windows 11 Pro 22H2,Charles Ramirez,,Facilities
+WS-8144,2026-03-15,dorothy_moore,c1:3e:78:d3:4c:89,Ubuntu 22.04 LTS,Patricia Thomas,,Marketing
+LT-5670,2026-04-08,jgreen,6a:7b:d2:eb:b5:08,ChromeOS 120,Skyler Chen,skyler.chen@acmecorp.io,Data Science
+DT-4138,2025-12-21,linda_muller,02:85:84:5a:f2:ff,macOS 14.3 Sonoma,Jennifer Yamamoto,jennifer.yamamoto@acmecorp.com,Finance
+MAC-7132,2025-12-26,robert_martinez,97:57:9d:d0:98:51,,Lisa Moore,lisa.moore@acmecorp.com,IT Operations
+DT-6039,2026-01-10,deborah.taylor,14:c7:95:c7:50:b5,Ubuntu 20.04 LTS,Kevin Miller,kevin.miller@acmecorp.io,
+VM-4995,2025-10-23,clopez,0b:2b:f0:c1:9d:d2,Ubuntu 24.04 LTS,Joseph Rodriguez,joseph.rodriguez@acmecorp.io,Marketing
+LNX-2479,2025-04-20,jessica_scott,5b:8d:a9:44:ee:1f,Ubuntu 22.04 LTS,,carol.mitchell@acmecorp.com,Compliance
+LNX-4090,2026-01-09,tkim,83:a1:3e:ca:71:48,Windows 11 Enterprise 23H2,Timothy Brown,timothy.brown@acmecorp.com,Human Resources
+VM-7209,2026-04-05,richard_thomas,65:fc:6e:44:cf:a5,Windows 11 Pro 22H2,James Perez,james.perez@acmecorp.com,Customer Support
+LNX-8761,2025-04-05,tlee,d0:04:05:5e:6a:0d,Windows 11 Pro 23H2,Karen Kim,karen.kim@acmecorp.com,Product Management
+LNX-7971,2026-04-23,mperez,fe:87:91:3d:d4:01,macOS 14.5 Sonoma,Quinn Thompson,quinn.thompson@acmecorp.com,Product Management
+VM-5681,2026-03-24,riley_king,92:37:95:73:76:cb,Ubuntu 22.04 LTS,Timothy Perez,timothy.perez@acmecorp.com,Marketing
+CB-6280,2026-02-08,joshua_hill,7a:e7:8c:ab:ac:d6,macOS 13.6 Ventura,Joseph Baker,joseph.baker@acmecorp.io,Sales
+CB-1530,2025-04-12,,0a:ac:79:fc:ca:db,Windows 11 Pro 22H2,Sarah Robinson,sarah.robinson@acmecorp.com,Marketing
+LNX-8657,,,1c:68:b8:c7:cb:2d,Windows 11 Pro 23H2,Kevin Miller,kevin.miller@acmecorp.io,Design
+DT-9837,2026-01-30,tberg,dc:5d:df:37:f8:f8,ChromeOS 118,Melissa Scott,melissa.scott@acmecorp.io,Compliance
+CB-3444,2026-04-09,karen_berg,,Fedora 40,Sandra King,sandra.king@acmecorp.io,Design
+DT-1043,2025-08-02,john.wilson,3f:1b:34:bd:e7:09,Windows 11 Pro 22H2,Richard Kim,richard.kim@acmecorp.io,DevOps
+CB-8842,2026-01-26,alewis,54:ce:d7:c0:97:e9,ChromeOS 120,James Campbell,james.campbell@acmecorp.io,Research
+WS-7504,2025-11-11,charles_johnson,63:59:61:37:5e:72,Windows 10 Enterprise 21H2,Matthew Smith,matthew.smith@acmecorp.io,Customer Support
+LNX-9408,2025-05-06,,4f:cb:3c:ea:d5:0f,macOS 15.2 Sequoia,Timothy Patel,timothy.patel@acmecorp.com,Executive
+MAC-8444,2025-11-14,jcosta,46:08:91:01:b0:d0,Windows 10 Pro 22H2,Sarah Robinson,sarah.robinson@acmecorp.com,Marketing
+VM-5911,2026-02-13,timothy_thompson,de:88:2f:c3:c1:b0,Windows 11 Enterprise 23H2,Margaret Williams,margaret.williams@acmecorp.com,Marketing
+WS-3068,2025-05-13,deborah_gonzalez,ac:3d:80:62:88:cc,macOS 14.3 Sonoma,Paul Davis,paul.davis@acmecorp.io,Marketing
+DT-5477,,,f4:72:00:03:de:c8,Red Hat Enterprise Linux 9.3,,,Product Management
+LNX-9335,2026-03-19,jflores,0d:18:21:c0:1c:8e,Windows 11 Enterprise 23H2,Jessica Gonzalez,jessica.gonzalez@acmecorp.com,Design
+WS-9837,2026-01-19,madams,19:bc:70:8f:8a:08,Fedora 40,Melissa Martinez,melissa.martinez@acmecorp.com,Legal
+WS-3870,2025-04-23,riley_clark,46:b0:09:2f:fb:f2,Windows 11 Pro 22H2,Kevin Young,kevin.young@acmecorp.com,Design
+LNX-4626,2025-10-08,cwright,63:65:67:e8:76:2d,Ubuntu 22.04 LTS,Kenneth Ramirez,kenneth.ramirez@acmecorp.io,Sales
+MAC-4453,2025-07-25,sandra.smith,54:34:28:53:00:c2,Red Hat Enterprise Linux 8.9,Quinn King,quinn.king@acmecorp.io,Finance
+WS-2298,2025-11-04,rwilson,97:9d:87:19:56:a5,,Betty Campbell,betty.campbell@acmecorp.io,
+DT-3538,2026-04-02,sbaker,cb:f0:37:48:ed:ff,macOS 15.2 Sequoia,Robert Berg,robert.berg@acmecorp.com,Security
+WS-1828,2025-07-02,barbara_miller,d6:57:ae:fb:e0:77,macOS 14.3 Sonoma,Mary Lopez,mary.lopez@acmecorp.io,Executive
+WS-1753,2025-11-17,lisa_anderson,0b:fc:db:ce:3c:e8,Windows 11 Pro 22H2,Joseph Kim,joseph.kim@acmecorp.com,Security
+MAC-7236,2026-04-22,james_harris,57:5c:72:b2:a7:51,Red Hat Enterprise Linux 9.3,Kenneth Ramirez,kenneth.ramirez@acmecorp.io,
+CB-7213,2025-05-13,andrew_martinez,59:25:47:a7:cb:e9,Windows 11 Pro 22H2,Kevin Young,kevin.young@acmecorp.com,Design
+DT-8141,2025-12-03,riley.johnson,13:a9:11:75:dd:80,Ubuntu 24.04 LTS,Steven Garcia,steven.garcia@acmecorp.com,Marketing
+LNX-6126,2025-06-11,jjackson,ea:12:e1:2e:b6:5b,ChromeOS 118,Harper Yamamoto,harper.yamamoto@acmecorp.com,Sales
+CB-2624,2025-06-18,matthew.roberts,20:ec:fd:fc:c4:4c,Red Hat Enterprise Linux 8.9,Susan Nelson,susan.nelson@acmecorp.io,Product Management
+SRV-6169,2026-01-19,melissa_williams,00:cc:5f:79:bc:1a,Windows 11 Pro 23H2,Nancy Carter,nancy.carter@acmecorp.com,Design
+DT-4648,2025-05-13,john_johnson,8f:5a:af:bf:89:80,ChromeOS 120,Karen Silva,karen.silva@acmecorp.com,Human Resources
+WS-4388,2026-01-24,kenneth_rodriguez,89:c8:71:63:34:ae,macOS 13.6 Ventura,John Singh,john.singh@acmecorp.io,Compliance
+WS-1753,2025-11-17,lisa_anderson,0b:fc:db:ce:3c:e8,Windows 11 Pro 22H2,Joseph Kim,joseph.kim@acmecorp.com,Security
+VM-7812,2025-10-14,kimberly.lee,f9:93:85:72:03:63,Windows 10 Pro 22H2,Carol Adams,carol.adams@acmecorp.com,Sales
+CB-3421,2025-08-26,william.brown,aa:78:89:13:2c:ba,Ubuntu 24.04 LTS,John Martin,john.martin@acmecorp.io,Sales
+MAC-8484,2025-04-21,donna.muller,f3:31:79:da:e5:a2,,Michelle Young,michelle.young@acmecorp.io,Facilities
+LT-6153,2025-12-05,alex.garcia,5a:e9:c4:3e:f2:1e,Windows 10 Enterprise 21H2,Joshua Williams,,Executive
+DT-5719,2025-04-02,william.muller,db:d5:1d:a6:d4:e6,macOS 13.6 Ventura,Mark Rodriguez,mark.rodriguez@acmecorp.io,Legal
+SRV-1517,2025-05-22,kenneth_perez,ba:a2:93:5b:41:9b,Windows 10 Pro 22H2,Skyler White,skyler.white@acmecorp.io,Product Management
+WS-2776,2026-04-26,jmartinez,75:76:25:79:43:3b,Ubuntu 22.04 LTS,,,IT Operations
+MAC-4705,2025-09-24,barbara.baker,91:c4:c5:fb:49:ff,macOS 14.3 Sonoma,Elizabeth Taylor,elizabeth.taylor@acmecorp.com,Product Management
+CB-7843,2026-02-12,david_white,55:bc:93:6b:23:6f,macOS 15.2 Sequoia,James Campbell,james.campbell@acmecorp.io,Research
+VM-4974,2026-01-17,avery_singh,,Windows 11 Enterprise 23H2,,quinn.thompson@acmecorp.com,Product Management
+LNX-6179,2026-02-07,krobinson,,Debian 12,Kimberly Anderson,kimberly.anderson@acmecorp.com,Engineering
+VM-2494,2025-08-27,tmitchell,88:f7:45:c2:4f:10,Windows 11 Enterprise 23H2,Betty Moore,betty.moore@acmecorp.com,IT Operations
+WS-6912,2025-12-27,betty_brown,e1:3d:f0:59:20:ea,macOS 14.5 Sonoma,Riley Williams,riley.williams@acmecorp.io,Product Management
+SRV-6085,2026-04-15,barbara_martinez,6d:d2:57:33:da:a7,Windows 11 Enterprise 23H2,Margaret Hall,margaret.hall@acmecorp.io,Human Resources
+LT-7112,2025-10-25,jessica_chen,68:a3:9d:88:d5:3e,Fedora 40,Joseph Baker,joseph.baker@acmecorp.io,Sales
+LNX-3815,2026-04-19,ttanaka,ff:3b:5c:e4:e0:01,macOS 15.2 Sequoia,James Campbell,james.campbell@acmecorp.io,Research
+CB-7135,2025-08-03,george.davis,a7:46:7c:42:4c:0e,Windows 10 Pro 22H2,Emily Mitchell,emily.mitchell@acmecorp.com,Security
+CB-1496,2026-01-31,,fa:ee:e0:b2:6b:be,Ubuntu 20.04 LTS,Mark Nguyen,mark.nguyen@acmecorp.io,Engineering
+MAC-7594,2025-04-01,,,macOS 14.3 Sonoma,Quinn Thompson,quinn.thompson@acmecorp.com,Product Management
+MAC-8195,2025-09-06,morgan.tanaka,2f:0b:4c:55:b2:0c,macOS 14.5 Sonoma,Skyler Chen,skyler.chen@acmecorp.io,Data Science
+LNX-9501,2026-04-27,donald.garcia,ff:2f:3a:4a:cb:18,Windows 10 Enterprise 21H2,Harper Yamamoto,harper.yamamoto@acmecorp.com,Sales
+DT-1815,2025-04-09,patricia_davis,2d:3b:39:c3:ce:35,macOS 15.2 Sequoia,,david.campbell@acmecorp.io,
+MAC-1042,2025-08-02,skyler.thomas,6d:12:96:62:dc:c2,ChromeOS 118,,skyler.white@acmecorp.io,Product Management
+SRV-6267,2026-03-07,alex.jackson,91:0b:ca:47:ac:04,Ubuntu 22.04 LTS,Timothy Lopez,timothy.lopez@acmecorp.com,Data Science
+CB-1307,2026-01-20,nancy_thompson,21:00:6d:b0:41:fe,Windows 10 Pro 22H2,Quinn Thompson,quinn.thompson@acmecorp.com,Product Management
+LNX-6080,2025-11-13,matthew.martin,0d:84:26:4f:0d:48,Windows 11 Pro 22H2,Riley Jones,riley.jones@acmecorp.io,DevOps
+LNX-1992,2026-02-03,patricia_lewis,2b:dc:da:0b:d3:74,Ubuntu 24.04 LTS,Betty Campbell,betty.campbell@acmecorp.io,Finance
+LT-1878,2025-05-14,james_anderson,92:10:7f:1e:3f:08,Red Hat Enterprise Linux 9.3,Melissa Martinez,melissa.martinez@acmecorp.com,Legal
+WS-3068,2025-05-13,deborah_gonzalez,ac:3d:80:62:88:cc,macOS 14.3 Sonoma,Paul Davis,paul.davis@acmecorp.io,Marketing
+LNX-4626,2025-10-08,cwright,63:65:67:e8:76:2d,Ubuntu 22.04 LTS,Kenneth Ramirez,kenneth.ramirez@acmecorp.io,Sales
+VM-6727,2025-10-24,elizabeth.nguyen,37:af:1f:ed:2b:64,Red Hat Enterprise Linux 8.9,Robert Muller,robert.muller@acmecorp.com,Design
+CB-3492,2025-12-03,dmoore,cd:59:3a:64:0c:08,macOS 15.2 Sequoia,Matthew Miller,matthew.miller@acmecorp.io,DevOps
+CB-8381,2025-12-21,susan_davis,,macOS 14.5 Sonoma,Nancy Jackson,nancy.jackson@acmecorp.com,Facilities
+CB-5169,2025-09-18,margaret.kim,20:7b:46:f3:09:10,macOS 13.6 Ventura,Mary Nelson,mary.nelson@acmecorp.com,QA
+LT-9835,,lbrown,ef:3f:81:13:0a:86,ChromeOS 118,Richard Jackson,richard.jackson@acmecorp.com,Sales
+VM-8609,2025-06-10,asmith,21:a2:58:15:82:13,Ubuntu 24.04 LTS,Skyler Thompson,skyler.thompson@acmecorp.com,Product Management
+DT-1230,2025-08-20,michelle.jones,e0:3d:d4:c3:95:34,Red Hat Enterprise Linux 9.3,James Perez,james.perez@acmecorp.com,Customer Support
+CB-6279,2025-12-14,mlopez,6b:94:3a:e4:07:22,macOS 13.6 Ventura,Carol Adams,carol.adams@acmecorp.com,Sales
+LNX-5022,2026-04-03,jordan_berg,36:2d:d2:1c:51:0e,macOS 13.6 Ventura,Margaret Williams,margaret.williams@acmecorp.com,Marketing
+VM-2020,2025-10-22,timothy_flores,e5:4b:39:2a:e3:0b,ChromeOS 118,Amanda Ramirez,amanda.ramirez@acmecorp.com,Finance
+CB-6644,2026-03-24,ssanchez,46:52:3d:e7:b6:77,Fedora 40,Margaret Williams,margaret.williams@acmecorp.com,Marketing
+SRV-2113,2025-12-18,awalker,2f:5c:60:c2:2b:99,Windows 11 Enterprise 23H2,Timothy Patel,timothy.patel@acmecorp.com,Executive
+CB-7865,2025-07-01,william_hill,4d:ed:c8:f4:19:88,,Betty Campbell,betty.campbell@acmecorp.io,Finance
+MAC-9005,2026-03-03,john_young,5a:f9:91:72:aa:c1,Fedora 40,William Mitchell,william.mitchell@acmecorp.io,Design
+VM-5961,2026-04-06,skyler_clark,c0:c4:7f:87:db:0d,ChromeOS 120,Betty Moore,betty.moore@acmecorp.com,
+VM-1272,2026-02-07,daniel.nguyen,d0:8c:40:00:71:88,ChromeOS 118,Kimberly Jackson,kimberly.jackson@acmecorp.io,
+SRV-9011,2026-02-11,tking,22:d9:0b:20:2d:99,Windows 10 Pro 22H2,Sandra King,sandra.king@acmecorp.io,Design
+SRV-6411,2025-06-06,jordan.tanaka,37:77:6d:f3:d0:00,macOS 14.3 Sonoma,,susan.rivera@acmecorp.io,IT Operations
+LT-1420,2025-05-06,,8e:9a:fd:4a:86:3f,Red Hat Enterprise Linux 8.9,Christopher Young,,Finance
+CB-5655,2025-09-28,robert_walker,21:40:84:15:01:cd,ChromeOS 118,Margaret Williams,margaret.williams@acmecorp.com,Marketing
+SRV-3875,2026-01-04,dlopez,87:d8:7f:ca:e1:9f,Red Hat Enterprise Linux 9.3,Kevin Miller,kevin.miller@acmecorp.io,Design
+VM-4422,2025-11-20,patricia.davis,5c:1d:f4:b8:7e:c3,Windows 11 Pro 22H2,Richard Jackson,richard.jackson@acmecorp.com,Sales
+MAC-5632,2025-06-28,dscott,a0:7f:d2:40:33:85,Windows 11 Pro 22H2,Timothy Patel,,
+MAC-6296,2026-02-19,emily.taylor,c0:c0:8c:de:dc:fe,Ubuntu 22.04 LTS,Skyler Chen,skyler.chen@acmecorp.io,
+LT-6085,2025-10-25,mark_perez,e6:9d:a3:71:62:0e,macOS 14.3 Sonoma,Morgan Green,morgan.green@acmecorp.com,Human Resources
+LT-1422,2025-06-09,anthony_perez,37:cb:ab:b1:75:1b,,James Perez,james.perez@acmecorp.com,Customer Support
+VM-1410,2025-04-04,mmuller,f2:9f:cd:44:a1:22,Windows 10 Pro 22H2,Kenneth Hernandez,kenneth.hernandez@acmecorp.com,Legal
+WS-3076,2025-08-15,thomas_wright,1e:03:07:37:f2:ca,Debian 12,Richard Kim,richard.kim@acmecorp.io,DevOps
+SRV-8933,2025-10-28,alex.berg,8b:e4:45:d1:86:54,Red Hat Enterprise Linux 8.9,Emily Mitchell,emily.mitchell@acmecorp.com,Security
+MAC-8849,2025-04-18,donald.perez,c5:18:ec:b3:56:bc,ChromeOS 120,Mark Patel,mark.patel@acmecorp.com,Sales
+LT-5569,2025-12-21,timothy.moore,,macOS 13.6 Ventura,Joseph Rodriguez,joseph.rodriguez@acmecorp.io,Marketing
+DT-6697,2026-03-21,richard_martinez,92:fb:2b:e6:e0:cb,macOS 14.3 Sonoma,Kevin Moore,kevin.moore@acmecorp.com,Business Development
+WS-1125,,kwright,25:f3:b5:06:1f:22,Red Hat Enterprise Linux 9.3,Joseph Baker,joseph.baker@acmecorp.io,Sales
+LNX-7807,,aanderson,4a:88:75:a9:75:9c,,Harper Torres,harper.torres@acmecorp.io,IT Operations
+LT-9289,2025-10-09,steven_jackson,d9:b0:58:8e:82:82,Ubuntu 20.04 LTS,Mark Rodriguez,mark.rodriguez@acmecorp.io,Legal
+LNX-3093,2025-05-12,joshua.flores,36:07:a4:7b:3f:4b,ChromeOS 120,Michelle Wright,michelle.wright@acmecorp.com,Marketing
+VM-4501,2025-09-24,dorothy.allen,1f:9c:a1:f6:44:f5,Fedora 40,Steven Garcia,steven.garcia@acmecorp.com,Marketing
+LNX-4898,2025-06-27,mrivera,43:68:73:e6:53:78,Windows 10 Pro 22H2,Melissa Martinez,melissa.martinez@acmecorp.com,Legal
+MAC-3068,2026-02-08,andrew.wilson,19:6c:55:4a:3e:16,Windows 11 Pro 23H2,Margaret Williams,margaret.williams@acmecorp.com,
+SRV-9749,2025-09-19,john.costa,f6:c5:3e:05:2a:97,Red Hat Enterprise Linux 9.3,Sarah Robinson,sarah.robinson@acmecorp.com,Marketing
+VM-3440,2025-11-17,michelle_garcia,18:f7:8d:d7:46:63,Red Hat Enterprise Linux 8.9,Anthony Young,anthony.young@acmecorp.io,IT Operations
+LT-4866,,mrobinson,01:bd:8e:a8:c2:e0,Ubuntu 22.04 LTS,,susan.anderson@acmecorp.com,Design
+LNX-5728,2025-12-13,james_berg,bd:99:2c:2e:73:90,,Thomas Sanchez,thomas.sanchez@acmecorp.com,Data Science
+SRV-2017,2025-03-30,john_king,,macOS 14.5 Sonoma,Karen Kim,karen.kim@acmecorp.com,Product Management
+VM-9214,2025-07-14,william_harris,07:77:dd:3c:f1:f8,Windows 11 Enterprise 23H2,Michelle Wright,michelle.wright@acmecorp.com,Marketing
+VM-6727,2025-10-24,elizabeth.nguyen,37:af:1f:ed:2b:64,Red Hat Enterprise Linux 8.9,Robert Muller,robert.muller@acmecorp.com,Design
+DT-8770,2025-04-05,qtorres,25:ec:b8:ab:a0:3c,Fedora 40,Anthony Young,anthony.young@acmecorp.io,IT Operations
+SRV-3842,2026-03-22,carol_patel,8f:2f:ce:46:df:88,Windows 10 Enterprise 21H2,Skyler Wright,skyler.wright@acmecorp.com,Data Science
+VM-2924,2025-12-15,nancy.moore,b1:96:be:f8:17:a3,ChromeOS 120,Mark Nguyen,mark.nguyen@acmecorp.io,Engineering
+WS-5272,2026-04-29,mary.campbell,cc:70:af:d1:8c:1b,macOS 14.5 Sonoma,Deborah Rodriguez,deborah.rodriguez@acmecorp.com,Procurement
+WS-1742,2025-07-17,acampbell,,ChromeOS 120,Jessica Gonzalez,jessica.gonzalez@acmecorp.com,Design
+VM-1693,2025-12-27,ajones,bf:03:f6:21:1e:b3,Windows 11 Pro 22H2,Sandra King,sandra.king@acmecorp.io,Design
+SRV-1717,2026-03-05,kgarcia,29:16:b9:74:e1:1b,Windows 10 Enterprise 21H2,Kevin Miller,,Design
+LNX-4862,2026-04-27,thomas_berg,2c:9f:a7:96:74:48,ChromeOS 120,Nancy Carter,nancy.carter@acmecorp.com,Design
+WS-3868,2025-06-29,donald.roberts,2d:48:f2:67:9f:2a,Windows 11 Enterprise 23H2,,robert.perez@acmecorp.com,Compliance
+LT-9452,2026-01-06,rrobinson,b8:e0:83:7b:ac:4d,Windows 11 Pro 22H2,Susan Nelson,susan.nelson@acmecorp.io,Product Management
+DT-9165,2025-07-02,ataylor,63:9b:5a:a2:74:c3,Ubuntu 24.04 LTS,Robert Rivera,robert.rivera@acmecorp.com,
+SRV-2480,2025-12-09,bwhite,b4:28:ba:cb:51:69,Windows 11 Pro 23H2,Kevin Young,kevin.young@acmecorp.com,Design
+MAC-7149,,karen.campbell,34:77:33:2a:33:ec,Red Hat Enterprise Linux 9.3,Kimberly Jackson,kimberly.jackson@acmecorp.io,
+WS-9518,2025-09-14,patricia_baker,0c:cf:bd:77:a1:89,Windows 11 Enterprise 23H2,James Campbell,james.campbell@acmecorp.io,Research
+LNX-1207,2025-11-20,qtorres,1e:05:50:d5:19:28,Ubuntu 22.04 LTS,Betty Moore,betty.moore@acmecorp.com,IT Operations
+CB-1194,2025-05-13,mark_green,e0:90:16:fc:33:e2,Windows 10 Enterprise 21H2,Amanda Ramirez,amanda.ramirez@acmecorp.com,Finance
+CB-5520,2025-06-04,,21:18:04:c9:93:6e,Windows 11 Pro 23H2,Richard Jackson,richard.jackson@acmecorp.com,Sales
+LT-6489,2026-01-10,steven_flores,91:20:24:99:30:71,Ubuntu 22.04 LTS,Matthew Moore,matthew.moore@acmecorp.io,DevOps
+CB-8432,2025-12-26,ctorres,b9:c6:24:11:1e:d0,Windows 11 Pro 23H2,Patricia Thomas,patricia.thomas@acmecorp.com,Marketing
+WS-2130,2026-03-23,alewis,7b:f5:88:40:6f:63,Ubuntu 24.04 LTS,Kimberly Martinez,kimberly.martinez@acmecorp.io,Human Resources
+WS-7563,,matthew.carter,04:6f:52:b2:05:25,Red Hat Enterprise Linux 9.3,Carol Mitchell,carol.mitchell@acmecorp.com,Compliance
+VM-2195,2026-01-25,kenneth_lopez,4c:70:71:9d:a9:30,Windows 11 Pro 22H2,David Campbell,david.campbell@acmecorp.io,Product Management
+WS-4131,2026-04-27,pscott,7c:07:4d:3b:2d:c4,macOS 14.3 Sonoma,Richard Rivera,richard.rivera@acmecorp.io,
+LNX-8251,2025-09-08,avery_torres,e6:a5:5f:2c:57:d8,Red Hat Enterprise Linux 9.3,,christopher.young@acmecorp.com,Finance
+SRV-9094,2026-04-25,erobinson,5f:27:82:ec:ed:0c,Windows 10 Enterprise 21H2,,mary.lopez@acmecorp.io,Executive
+VM-7809,2025-04-10,bgonzalez,56:32:57:22:b4:3f,Debian 12,Sandra Harris,sandra.harris@acmecorp.io,Design
+CB-6003,2025-09-18,nancy_perez,a0:ed:f0:55:30:c3,Windows 11 Pro 22H2,Ashley Taylor,ashley.taylor@acmecorp.com,Marketing
+MAC-8504,2025-05-06,susan_jones,4f:f5:58:8d:a9:9f,Windows 10 Pro 22H2,Margaret Clark,margaret.clark@acmecorp.io,Sales
+VM-9171,2025-07-21,charles.wright,75:45:4f:1e:81:2d,Debian 12,Kenneth Davis,kenneth.davis@acmecorp.com,Customer Support
+DT-2586,2026-03-04,nancy_torres,05:40:06:41:12:6a,macOS 13.6 Ventura,Melissa Martinez,melissa.martinez@acmecorp.com,Legal
+VM-1251,2025-10-28,david.hall,63:15:42:2f:d5:ab,Red Hat Enterprise Linux 8.9,Morgan Wright,morgan.wright@acmecorp.io,Business Development
+MAC-6400,2025-06-29,mlewis,cb:31:72:43:24:0b,Windows 11 Enterprise 23H2,Patricia Thomas,patricia.thomas@acmecorp.com,Marketing
+LNX-8532,2025-06-22,,6f:3d:0e:86:7e:8d,Red Hat Enterprise Linux 9.3,Michael Miller,michael.miller@acmecorp.io,DevOps
+WS-9837,2026-04-22,nancy_sanchez,d5:c9:eb:14:c4:77,Windows 10 Enterprise 21H2,Jennifer Yamamoto,jennifer.yamamoto@acmecorp.com,Finance
+LT-1744,2025-03-27,thomas_martin,,Red Hat Enterprise Linux 9.3,Timothy Lopez,timothy.lopez@acmecorp.com,Data Science
+SRV-9285,2025-11-04,,c0:55:e8:61:42:56,Red Hat Enterprise Linux 8.9,Margaret Berg,margaret.berg@acmecorp.io,DevOps
+VM-9782,2025-05-24,mmitchell,a4:88:4d:33:14:fc,Windows 10 Pro 22H2,Melissa Scott,melissa.scott@acmecorp.io,Compliance
+LT-3924,2025-04-30,joshua_torres,70:66:ad:7a:44:90,macOS 15.2 Sequoia,Morgan Green,morgan.green@acmecorp.com,Human Resources
+SRV-1841,2026-01-16,john_patel,28:bb:ff:cf:0e:bf,macOS 13.6 Ventura,Alex Baker,alex.baker@acmecorp.io,Business Development
+LNX-9890,2025-08-17,sandra_sanchez,89:ab:66:b8:7a:df,Debian 12,Matthew Smith,matthew.smith@acmecorp.io,Customer Support
+VM-2904,2026-03-28,quinn.moore,af:92:bd:0b:04:aa,Ubuntu 24.04 LTS,Kenneth Ramirez,kenneth.ramirez@acmecorp.io,Sales
+SRV-3417,2025-10-21,bmartin,7a:06:e8:8d:45:7a,Windows 10 Pro 22H2,Kevin Moore,kevin.moore@acmecorp.com,Business Development
+LNX-2108,2025-05-31,richard.thomas,3b:9a:a2:9e:6d:1c,Red Hat Enterprise Linux 8.9,Thomas Sanchez,thomas.sanchez@acmecorp.com,Data Science
+MAC-5742,2026-04-14,carol.campbell,b6:55:48:3d:28:bc,Fedora 40,Sandra Flores,sandra.flores@acmecorp.com,Marketing
+DT-6373,2025-05-28,qlopez,eb:84:88:ff:18:39,macOS 15.2 Sequoia,Deborah Rodriguez,deborah.rodriguez@acmecorp.com,Procurement
+CB-3655,2025-04-15,jberg,43:dc:cc:a5:d0:60,Windows 11 Pro 23H2,Robert Perez,robert.perez@acmecorp.com,Compliance
+CB-8489,2025-10-29,jordan_lewis,bc:a6:17:12:0c:4d,macOS 15.2 Sequoia,Carol Green,carol.green@acmecorp.io,Research
+LNX-3578,2026-02-27,joshua.martin,3f:6f:cb:2c:fd:54,macOS 14.5 Sonoma,Kevin Miller,kevin.miller@acmecorp.io,Design
+MAC-1939,2026-01-29,mary_hill,f8:7e:b0:41:bf:b4,macOS 14.5 Sonoma,Sarah Robinson,sarah.robinson@acmecorp.com,Marketing
+VM-4015,2025-05-06,quinn_king,00:93:ba:f2:71:b5,macOS 14.3 Sonoma,John Singh,john.singh@acmecorp.io,Compliance
+SRV-5451,2026-04-04,sandra_williams,fe:3d:51:66:c3:13,Debian 12,Betty Nelson,betty.nelson@acmecorp.io,Facilities
+LNX-7592,2026-01-06,kimberly_baker,5d:2d:fc:de:86:84,Debian 12,Kimberly Martinez,kimberly.martinez@acmecorp.io,Human Resources
+DT-9751,2026-02-10,william_costa,36:95:81:4e:b1:4e,macOS 15.2 Sequoia,Melissa Scott,melissa.scott@acmecorp.io,Compliance
+CB-2582,2025-11-08,mbrown,f5:7d:22:3a:1c:8b,Debian 12,Kimberly Martinez,kimberly.martinez@acmecorp.io,
+LNX-9525,2025-11-24,mscott,24:70:c5:59:cd:1d,Ubuntu 24.04 LTS,Joseph Rodriguez,joseph.rodriguez@acmecorp.io,Marketing
+SRV-9196,2025-11-20,alex.walker,80:25:59:22:bc:2c,macOS 13.6 Ventura,Deborah Rodriguez,deborah.rodriguez@acmecorp.com,Procurement
+DT-8531,2025-07-12,jennifer_torres,6c:a4:e6:fe:b7:5e,Windows 11 Pro 23H2,Robert Rivera,,Product Management
+VM-8843,,michelle.young,2d:4c:9d:25:67:7c,Red Hat Enterprise Linux 8.9,Thomas Sanchez,thomas.sanchez@acmecorp.com,Data Science
+WS-5754,2025-07-14,donald.wilson,fb:f7:76:28:5e:43,Red Hat Enterprise Linux 9.3,David Campbell,,Product Management
+LNX-7512,2025-08-29,anthony.thompson,6a:9e:67:3b:2e:c3,macOS 14.5 Sonoma,,mark.patel@acmecorp.com,Sales
+WS-6213,2026-02-25,william_davis,0c:b2:f8:c1:8b:90,Fedora 40,Christopher Young,christopher.young@acmecorp.com,
+LT-3306,2025-07-16,karen_martin,de:fe:cd:98:e5:e6,Windows 11 Enterprise 23H2,William White,william.white@acmecorp.io,IT Operations
+DT-4214,2025-11-11,,b4:a1:70:f0:65:13,Red Hat Enterprise Linux 9.3,Susan Anderson,susan.anderson@acmecorp.com,Design
+MAC-7691,2025-06-08,daniel_rodriguez,72:a4:69:19:bd:ee,macOS 15.2 Sequoia,Robert Allen,robert.allen@acmecorp.com,Customer Support
+MAC-8355,2025-11-27,jyamamoto,ab:c9:b2:90:d3:de,Ubuntu 22.04 LTS,Sandra Lee,sandra.lee@acmecorp.com,Engineering
+WS-2761,2025-12-19,aberg,ca:7d:7c:84:8d:e6,macOS 13.6 Ventura,Margaret Berg,margaret.berg@acmecorp.io,DevOps
+CB-5475,2026-02-01,pnguyen,41:f4:6f:8a:33:7f,Windows 11 Pro 23H2,Susan Nelson,susan.nelson@acmecorp.io,Product Management
+VM-4948,2025-08-27,dlee,b2:62:92:d3:bd:ac,Windows 10 Enterprise 21H2,Joseph Kim,joseph.kim@acmecorp.com,Security
+CB-8484,2025-11-25,robert_martinez,1b:0e:48:b6:36:45,macOS 14.5 Sonoma,Timothy Moore,timothy.moore@acmecorp.io,Finance
+SRV-8546,2025-10-11,emily_perez,f1:01:dc:28:6f:23,Ubuntu 20.04 LTS,Mark Patel,mark.patel@acmecorp.com,Sales
+SRV-5471,2026-01-05,kimberly.white,97:5d:61:d0:50:45,,Margaret Berg,margaret.berg@acmecorp.io,DevOps
+LNX-3662,2026-04-20,kevin_lewis,ca:0e:10:a0:48:8f,Windows 11 Pro 22H2,Elizabeth Taylor,elizabeth.taylor@acmecorp.com,Product Management
+MAC-4836,2025-12-04,thomas.gonzalez,a3:1d:4f:74:bb:18,ChromeOS 118,Carol Adams,carol.adams@acmecorp.com,Sales
+VM-6530,2025-04-09,william.gonzalez,4e:77:04:45:08:44,Windows 10 Pro 22H2,Susan Rivera,susan.rivera@acmecorp.io,IT Operations
+MAC-1356,2025-09-16,brian_davis,e9:ba:05:e0:da:48,Ubuntu 20.04 LTS,Robert Harris,robert.harris@acmecorp.io,Business Development
+MAC-6562,2026-01-12,,58:76:84:f9:57:78,,Timothy Moore,timothy.moore@acmecorp.io,Finance
+VM-7770,2026-03-26,taylor_nguyen,08:2e:e8:53:53:43,Ubuntu 20.04 LTS,,skyler.carter@acmecorp.com,Legal
+DT-7765,2025-07-24,dmiller,fd:a4:85:d3:36:5d,Windows 11 Pro 22H2,Sandra King,sandra.king@acmecorp.io,Design
+WS-8368,2025-05-18,elizabeth_perez,20:5c:4f:a2:14:af,ChromeOS 118,Robert Allen,robert.allen@acmecorp.com,Customer Support
+MAC-1689,2025-06-12,andrew.roberts,33:42:2b:2c:18:3d,ChromeOS 120,,alex.baker@acmecorp.io,Business Development
+LT-5649,2025-06-19,,25:e8:19:f8:95:12,macOS 14.3 Sonoma,Robert Muller,robert.muller@acmecorp.com,Design
+LT-6447,2026-01-28,melissa.muller,58:59:48:fc:c6:82,ChromeOS 118,Robert Harris,robert.harris@acmecorp.io,Business Development
+SRV-8319,2026-01-29,cbaker,c3:62:63:00:64:67,Ubuntu 24.04 LTS,Kevin Moore,kevin.moore@acmecorp.com,Business Development
+LT-3108,2025-08-12,skyler.perez,0a:55:05:bf:c1:b2,Ubuntu 22.04 LTS,Quinn Thompson,quinn.thompson@acmecorp.com,Product Management
+SRV-3441,2025-09-23,susan_hernandez,d4:77:89:5e:e7:fe,macOS 15.2 Sequoia,Riley Williams,riley.williams@acmecorp.io,Product Management
+VM-1713,2025-07-26,taylor.hill,,macOS 15.2 Sequoia,Taylor Nelson,taylor.nelson@acmecorp.com,Customer Support
+LNX-7095,2026-01-08,,a1:cd:77:df:7d:ed,Windows 10 Enterprise 21H2,Mary Nelson,mary.nelson@acmecorp.com,QA
+CB-6460,2026-04-08,robert_perez,0d:ad:31:63:68:36,ChromeOS 118,Carol Green,,Research
+MAC-6848,2026-02-08,michelle.garcia,30:58:27:be:97:39,ChromeOS 118,Kevin Miller,kevin.miller@acmecorp.io,Design
+CB-5397,2026-04-25,emily_davis,1d:c7:9e:9c:44:00,,Quinn King,quinn.king@acmecorp.io,Finance
+MAC-8433,2025-08-27,cking,c6:cd:90:cc:9f:3c,Windows 10 Enterprise 21H2,Robert Allen,robert.allen@acmecorp.com,Customer Support
+MAC-6567,2026-02-14,richard.lopez,20:17:91:53:81:6f,Windows 10 Pro 22H2,Riley Jones,riley.jones@acmecorp.io,DevOps
+LNX-7095,2026-01-08,,a1:cd:77:df:7d:ed,Windows 10 Enterprise 21H2,Mary Nelson,mary.nelson@acmecorp.com,QA
+CB-9715,2026-04-28,daniel.silva,ac:63:ca:60:31:01,Windows 11 Pro 22H2,Elizabeth Moore,elizabeth.moore@acmecorp.io,Business Development
+CB-8916,2026-04-29,kimberly.hall,57:1f:1e:e6:cb:dd,Fedora 40,Timothy Brown,timothy.brown@acmecorp.com,Human Resources
+LT-2527,2026-01-14,sflores,68:6d:f7:d0:2a:ac,ChromeOS 118,Riley Sanchez,riley.sanchez@acmecorp.com,Legal
+MAC-1536,2025-09-19,deborah.miller,61:4f:50:66:73:4e,ChromeOS 118,David Campbell,david.campbell@acmecorp.io,Product Management
+WS-9751,2025-04-22,dwalker,0a:cf:f6:fc:c5:30,Red Hat Enterprise Linux 8.9,Alex Walker,alex.walker@acmecorp.io,IT Operations
+VM-9806,2025-07-28,cadams,26:41:ef:e3:d1:3b,ChromeOS 120,Linda Muller,linda.muller@acmecorp.com,Compliance
+LT-2311,2025-07-26,dnelson,08:4d:c8:c0:bc:cc,macOS 15.2 Sequoia,Michelle Wright,michelle.wright@acmecorp.com,Marketing
+LT-5846,2025-06-18,andrew.berg,72:8b:de:04:e3:98,Windows 11 Pro 23H2,Kevin Young,kevin.young@acmecorp.com,Design
+MAC-9740,2025-11-25,mark_torres,0b:01:ea:9d:fe:82,Ubuntu 24.04 LTS,Robert Rivera,robert.rivera@acmecorp.com,Product Management
+WS-2217,2025-11-26,sthomas,af:69:cc:36:c2:95,ChromeOS 118,,amanda.ramirez@acmecorp.com,
+WS-9700,2025-10-10,christopher.hernandez,10:53:cc:47:ea:14,Ubuntu 24.04 LTS,Susan Nelson,susan.nelson@acmecorp.io,
+CB-7865,2025-12-21,michael.roberts,,ChromeOS 118,Riley Smith,riley.smith@acmecorp.com,
+LT-2592,2025-07-21,jmitchell,36:b1:d4:79:07:4c,Fedora 40,Thomas Sanchez,thomas.sanchez@acmecorp.com,
+LT-9691,2025-10-12,betty_miller,b6:68:08:b7:c6:95,macOS 13.6 Ventura,Sandra Lee,sandra.lee@acmecorp.com,Engineering
+SRV-5334,2025-11-30,andrew_brown,09:3c:f1:52:d4:11,,Kevin Miller,kevin.miller@acmecorp.io,Design
+LT-8606,2025-11-29,thomas_rodriguez,16:c9:f7:8c:af:d8,Red Hat Enterprise Linux 9.3,Mark Nguyen,mark.nguyen@acmecorp.io,Engineering
+DT-6731,2026-02-24,harper_thompson,f4:46:a1:d9:5b:5e,macOS 15.2 Sequoia,Kevin Moore,,Business Development
+LNX-2713,2025-09-16,tyoung,c7:9b:93:a6:be:72,Ubuntu 22.04 LTS,Joshua Williams,joshua.williams@acmecorp.com,Executive
+LNX-9311,,djackson,6f:34:55:1c:01:7f,macOS 15.2 Sequoia,Nancy Carter,nancy.carter@acmecorp.com,Design
+SRV-3009,2025-03-27,krobinson,8a:7e:b1:a4:a4:a6,Ubuntu 24.04 LTS,Michael Miller,michael.miller@acmecorp.io,DevOps
+DT-7367,2025-08-15,nancy.flores,1c:ac:1a:18:b9:9d,macOS 13.6 Ventura,Paul Davis,paul.davis@acmecorp.io,Marketing
+MAC-8894,2025-03-30,mark_tanaka,97:39:ec:3c:b6:99,Fedora 40,Linda Muller,linda.muller@acmecorp.com,Compliance
+VM-5438,2025-08-11,joseph.gonzalez,d7:2a:23:66:7a:5d,Windows 11 Pro 22H2,Christopher Young,christopher.young@acmecorp.com,Finance
+DT-2354,2026-01-30,donald.gonzalez,de:5e:a1:20:a0:5c,Ubuntu 24.04 LTS,Riley Sanchez,riley.sanchez@acmecorp.com,Legal
+LNX-6658,2025-08-10,,36:b6:d9:f4:60:95,Red Hat Enterprise Linux 9.3,Margaret Berg,margaret.berg@acmecorp.io,DevOps
+SRV-5471,2026-01-05,kimberly.white,97:5d:61:d0:50:45,,Margaret Berg,margaret.berg@acmecorp.io,DevOps
+SRV-4376,,lisa.walker,77:ae:53:30:2b:d1,Ubuntu 24.04 LTS,Robert Williams,robert.williams@acmecorp.com,Data Science
+MAC-8585,2025-11-28,quinn_singh,ea:bd:e0:57:bd:fb,Ubuntu 20.04 LTS,Mark Rodriguez,mark.rodriguez@acmecorp.io,Legal
+MAC-2887,2026-02-15,mnguyen,25:46:99:60:e7:29,Ubuntu 22.04 LTS,Richard Jackson,richard.jackson@acmecorp.com,Sales
+SRV-1349,2025-12-14,sramirez,51:c8:35:2a:5d:6f,macOS 14.5 Sonoma,Christopher Young,christopher.young@acmecorp.com,Finance
+DT-2251,2025-12-25,ashley_singh,ac:05:0b:55:35:e3,Windows 11 Pro 22H2,Kenneth Ramirez,kenneth.ramirez@acmecorp.io,Sales
+LT-7018,2025-10-20,mnelson,0a:ed:06:a3:63:40,Windows 11 Pro 23H2,Margaret Hall,margaret.hall@acmecorp.io,Human Resources
+SRV-2922,,paul_rodriguez,9d:44:a1:b2:3e:7c,Windows 11 Pro 22H2,Matthew Miller,matthew.miller@acmecorp.io,DevOps
+VM-1519,2025-04-27,charles.lee,99:6c:ec:69:cd:23,ChromeOS 120,Paul Davis,paul.davis@acmecorp.io,Marketing
+VM-8373,2025-11-02,joshua_sanchez,b4:7b:1e:03:aa:a4,Red Hat Enterprise Linux 8.9,Matthew Miller,matthew.miller@acmecorp.io,DevOps
+LNX-2215,2025-10-14,jnguyen,b6:b1:3b:33:c2:94,Windows 11 Pro 22H2,Joshua Taylor,joshua.taylor@acmecorp.com,Facilities
+LNX-7821,2026-02-07,anthony_roberts,02:af:7f:97:5a:2a,macOS 13.6 Ventura,Betty Moore,betty.moore@acmecorp.com,IT Operations
+SRV-3001,2025-05-08,christopher.green,99:d1:87:15:bf:3f,,William Chen,william.chen@acmecorp.com,QA
+CB-2140,2025-08-23,margaret_rodriguez,86:84:8a:e8:3b:75,macOS 14.5 Sonoma,Jessica Anderson,jessica.anderson@acmecorp.com,Finance
+LNX-8149,2025-05-09,harper_nelson,01:58:58:8e:e8:8a,Ubuntu 20.04 LTS,Betty Campbell,betty.campbell@acmecorp.io,Finance
+SRV-7511,2025-09-09,adavis,64:0a:d9:3d:36:c4,macOS 13.6 Ventura,Michelle Wright,michelle.wright@acmecorp.com,
+LNX-6764,2025-04-05,rallen,f0:e2:b7:71:77:6d,Debian 12,Elizabeth Taylor,elizabeth.taylor@acmecorp.com,Product Management
+CB-9031,,daniel_gonzalez,d6:0b:5f:41:ca:44,macOS 15.2 Sequoia,Patricia Brown,patricia.brown@acmecorp.io,Research
+WS-1932,2026-03-17,gadams,44:03:89:8f:21:0a,Debian 12,Melissa Martinez,melissa.martinez@acmecorp.com,Legal
+VM-5557,2025-03-26,kimberly.adams,f7:9e:32:49:49:8d,Fedora 40,,sandra.harris@acmecorp.io,Design
+LT-6067,2025-07-09,blopez,fd:98:49:5e:94:07,macOS 14.5 Sonoma,Skyler Wright,skyler.wright@acmecorp.com,Data Science
+DT-9674,2025-10-16,mhall,f3:06:4c:cc:e5:56,Windows 10 Enterprise 21H2,Susan Anderson,,Design
+DT-3712,2025-09-29,rtorres,0f:05:ad:ee:f3:a0,,Betty Nelson,betty.nelson@acmecorp.io,Facilities
+WS-3034,,donna.robinson,11:e7:57:52:2f:37,Red Hat Enterprise Linux 9.3,Jessica Anderson,jessica.anderson@acmecorp.com,Finance
+MAC-5735,2026-01-24,tkim,8f:d0:39:fd:38:55,Windows 11 Enterprise 23H2,Skyler Wright,,Data Science
+LNX-2644,2026-02-14,tmartin,43:5e:b8:49:2f:cb,,Mark Nguyen,mark.nguyen@acmecorp.io,Engineering
+VM-5342,2025-05-24,emoore,e4:f2:5c:c0:0b:6a,Red Hat Enterprise Linux 8.9,Kevin Moore,kevin.moore@acmecorp.com,Business Development
+LNX-3430,2025-05-31,jordan_martin,44:8a:b0:b7:b3:39,Windows 10 Enterprise 21H2,Michael Miller,michael.miller@acmecorp.io,DevOps
+CB-3223,2026-03-14,mwright,92:d3:82:f5:db:d7,Fedora 40,Michelle Wright,,
+SRV-5054,2026-04-17,joseph_lewis,2d:38:10:fb:95:42,Ubuntu 24.04 LTS,,morgan.green@acmecorp.com,Human Resources
+LT-7937,2026-01-16,george.green,a6:75:8e:89:df:8a,Windows 11 Pro 22H2,Riley Jones,riley.jones@acmecorp.io,DevOps
+LNX-6764,2025-04-05,rallen,f0:e2:b7:71:77:6d,Debian 12,Elizabeth Taylor,elizabeth.taylor@acmecorp.com,Product Management
+CB-3878,2025-12-01,betty.robinson,02:01:2e:3e:81:3c,Windows 11 Pro 23H2,,sarah.robinson@acmecorp.com,Marketing
+DT-2210,2026-02-11,dbaker,e9:eb:16:c6:04:ac,Windows 11 Enterprise 23H2,Susan Rivera,susan.rivera@acmecorp.io,IT Operations
+LT-4986,2026-04-09,,8d:70:7f:de:3c:31,macOS 14.3 Sonoma,Sandra King,sandra.king@acmecorp.io,Design
+WS-2625,2025-06-24,nhall,48:9e:4c:09:60:85,Windows 11 Pro 23H2,,nancy.carter@acmecorp.com,Design
+CB-7381,,andrew_hill,8b:cf:dd:e2:4b:1b,ChromeOS 118,Robert Perez,robert.perez@acmecorp.com,Compliance
+SRV-6912,2026-03-14,elizabeth.costa,e4:93:00:4c:c8:48,,Nancy Jackson,nancy.jackson@acmecorp.com,Facilities
+WS-6517,2026-01-03,daniel.green,51:71:b0:e8:08:04,macOS 15.2 Sequoia,Riley Williams,riley.williams@acmecorp.io,Product Management
+DT-3868,2025-07-22,anthony_jones,a7:b1:09:92:cb:3a,Windows 11 Pro 22H2,Skyler Thompson,skyler.thompson@acmecorp.com,Product Management
+MAC-6549,2026-02-23,dmartinez,2d:59:66:41:da:23,Windows 10 Enterprise 21H2,,margaret.williams@acmecorp.com,Marketing
+LT-7267,2025-09-22,christopher_anderson,84:9f:c3:17:9c:5a,Fedora 40,Jessica Anderson,jessica.anderson@acmecorp.com,Finance
+SRV-6169,2026-03-15,jwhite,68:9e:fb:4c:84:78,Red Hat Enterprise Linux 8.9,Margaret Williams,margaret.williams@acmecorp.com,Marketing
+WS-2375,2025-04-11,jordan_robinson,c9:e7:01:c8:d6:c6,Red Hat Enterprise Linux 9.3,Nancy Carter,nancy.carter@acmecorp.com,Design
+LT-7730,2025-09-15,anthony_yamamoto,8a:96:f2:ef:29:51,macOS 14.5 Sonoma,Mary Nelson,,QA
+LNX-3363,2025-07-14,karen.martinez,8b:6b:9d:1b:9d:d6,Red Hat Enterprise Linux 9.3,Mark Rodriguez,mark.rodriguez@acmecorp.io,Legal
+MAC-2330,2025-12-21,timothy.thompson,58:08:cc:8d:90:2d,Windows 10 Pro 22H2,Linda Muller,linda.muller@acmecorp.com,Compliance
+LNX-4678,2025-09-04,cnelson,73:ac:93:5b:21:8d,Red Hat Enterprise Linux 8.9,Matthew Miller,matthew.miller@acmecorp.io,DevOps
+MAC-2353,2026-03-10,john.lopez,bd:9f:64:8e:2a:5f,Windows 11 Pro 23H2,Carol Mitchell,carol.mitchell@acmecorp.com,Compliance
+VM-7246,2025-12-28,michael_rivera,c5:1b:1d:67:53:1f,macOS 14.5 Sonoma,Mark Patel,mark.patel@acmecorp.com,Sales
+MAC-6807,2026-03-19,sarah.williams,f3:3b:7b:36:fe:32,Fedora 40,Richard Kim,richard.kim@acmecorp.io,
+SRV-1686,2025-10-13,ecarter,1a:84:32:91:ee:a8,Windows 11 Pro 23H2,Taylor Nelson,taylor.nelson@acmecorp.com,Customer Support
+CB-3937,2025-05-03,donald.silva,e3:01:f1:46:ef:1c,Fedora 40,Skyler White,skyler.white@acmecorp.io,Product Management
+CB-7464,2025-06-18,morgan.martinez,c4:80:f6:fb:3d:65,macOS 14.3 Sonoma,,mark.rodriguez@acmecorp.io,Legal
+LT-8705,,kimberly_smith,bb:b4:ee:10:07:56,Ubuntu 24.04 LTS,Riley Williams,riley.williams@acmecorp.io,Product Management
+DT-8834,2026-02-26,jchen,c3:b4:e9:84:cb:f1,,Betty Moore,betty.moore@acmecorp.com,IT Operations
+LNX-2882,2025-07-08,hsilva,48:2d:a4:1c:3b:d0,Windows 10 Enterprise 21H2,Paul Wilson,,Human Resources
+MAC-1744,,jordan_adams,50:90:6c:39:71:46,Ubuntu 24.04 LTS,Deborah Rodriguez,deborah.rodriguez@acmecorp.com,
+WS-6061,2026-03-22,christopher.yamamoto,33:bc:24:c1:f3:ba,ChromeOS 118,Thomas Davis,thomas.davis@acmecorp.com,Design
+CB-2146,2025-06-19,joseph_martin,01:a6:08:3c:8d:ff,Windows 10 Enterprise 21H2,Joseph Rodriguez,joseph.rodriguez@acmecorp.io,Marketing
+SRV-3535,2025-12-24,christopher.mitchell,27:e5:fc:a8:32:44,Ubuntu 20.04 LTS,Jennifer Yamamoto,jennifer.yamamoto@acmecorp.com,Finance
+SRV-7498,2025-06-06,,ec:52:74:c4:09:4e,Ubuntu 24.04 LTS,Kenneth Hernandez,kenneth.hernandez@acmecorp.com,Legal
+VM-7686,2025-09-02,djones,eb:68:1f:ed:3e:b9,macOS 13.6 Ventura,Robert Rivera,robert.rivera@acmecorp.com,Product Management
+VM-9653,2026-03-29,alee,08:5f:e2:97:25:9a,Ubuntu 22.04 LTS,Margaret Clark,margaret.clark@acmecorp.io,Sales
+VM-9482,2025-03-31,cking,e6:5f:99:17:e5:d5,Windows 10 Enterprise 21H2,,joseph.kim@acmecorp.com,Security
+WS-4048,2025-05-03,lisa_wilson,cd:f3:d5:46:b7:40,ChromeOS 120,Margaret Clark,margaret.clark@acmecorp.io,Sales
+SRV-8619,2026-04-14,dorothy_costa,77:5a:1d:ab:bd:78,Ubuntu 20.04 LTS,William Chen,william.chen@acmecorp.com,QA
+VM-8840,2025-07-08,jberg,e6:db:83:04:a0:62,Ubuntu 22.04 LTS,Kevin Moore,,Business Development
+SRV-1710,2025-11-07,william.ramirez,0e:7b:84:4b:5c:f4,Red Hat Enterprise Linux 9.3,Alex Walker,alex.walker@acmecorp.io,IT Operations
+SRV-4266,2025-06-04,michael.miller,bd:fa:da:3d:fb:36,Windows 11 Pro 22H2,Nancy Jackson,nancy.jackson@acmecorp.com,Facilities
+VM-3780,2025-07-21,kimberly.anderson,35:d9:04:6a:5b:5f,,Charles Ramirez,charles.ramirez@acmecorp.com,Facilities
+LNX-9728,,avery.moore,89:fd:27:1f:d8:0c,Fedora 40,Anthony Young,anthony.young@acmecorp.io,
+VM-8242,2026-01-20,dwilliams,10:95:65:6a:5e:d3,macOS 15.2 Sequoia,Matthew Miller,matthew.miller@acmecorp.io,DevOps
+LT-3626,2026-02-07,alewis,02:71:10:cb:a6:85,Ubuntu 20.04 LTS,Melissa Martinez,melissa.martinez@acmecorp.com,Legal
+DT-3209,2025-04-17,david_robinson,fc:5c:2c:51:3c:c6,Windows 11 Pro 22H2,Skyler Thompson,skyler.thompson@acmecorp.com,Product Management
+WS-5807,2025-09-27,michelle.perez,55:9b:b6:69:fa:87,Ubuntu 20.04 LTS,,john.martin@acmecorp.io,Sales
+VM-8354,2025-09-27,ncarter,0b:56:16:05:34:57,macOS 15.2 Sequoia,Timothy Lopez,timothy.lopez@acmecorp.com,Data Science
+CB-1341,2025-12-29,sarah_taylor,11:73:58:50:b2:62,macOS 15.2 Sequoia,,timothy.lopez@acmecorp.com,Data Science
+MAC-9199,2025-05-31,daniel.yamamoto,73:ac:91:a8:11:73,ChromeOS 120,Robert Muller,robert.muller@acmecorp.com,Design
+SRV-2124,2025-03-28,ahernandez,c9:53:da:43:03:0d,ChromeOS 118,Steven Garcia,steven.garcia@acmecorp.com,Marketing
+SRV-6016,2026-03-14,ebrown,c9:a0:44:1c:3c:49,Debian 12,Riley Smith,riley.smith@acmecorp.com,Design
+LT-1672,2026-04-22,jroberts,68:e5:af:32:43:5c,Windows 11 Enterprise 23H2,Timothy Moore,timothy.moore@acmecorp.io,Finance
+SRV-4266,2025-06-04,michael.miller,bd:fa:da:3d:fb:36,Windows 11 Pro 22H2,Nancy Jackson,nancy.jackson@acmecorp.com,Facilities
+CB-8007,2025-07-31,christopher.tanaka,61:55:36:20:b5:75,Ubuntu 20.04 LTS,,sandra.harris@acmecorp.io,Design
+LT-2323,2026-03-07,kevin.singh,e2:f8:ec:47:85:ee,Windows 10 Enterprise 21H2,Paul Davis,paul.davis@acmecorp.io,Marketing
